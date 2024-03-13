@@ -37,5 +37,5 @@ jobs:
                     deploy-message: "Deploy from GitHub Actions"
                     production-deploy: true
                 env:
-                    NETLIFY_AUTH_TOKEN: ${{ secrets.nfp_GYgeMZEiyrHm9pbyBK459zjMDo3ZyP2210a8 }}
-                    NETLIFY_SITE_ID: ${{ secrets.b4d7794b-52f2-4fd2-b312-912d3e737580 }}
+                    NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+                    NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
