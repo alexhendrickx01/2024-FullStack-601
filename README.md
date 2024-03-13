@@ -10,4 +10,4 @@
 | student4 | [Alex Hendrickx](mailto:r0892196@student.thomasmore.be) | 1ITF06 | [alexhendrickx01](https://github.com/alexhendrickx01) |
 
 - **GitHub Repo**: [https://github.com/itfactory-tm/2024-FullStack-601](https://github.com/itfactory-tm/....)
-- **Netlify Hosting**: [https://subdomain.netlify.app](https://subdomain.netlify.app)
+- **Netlify Hosting**: [https://fullstackgroup1.netlify.app](https://fullstackgroup1.netlify.app)
