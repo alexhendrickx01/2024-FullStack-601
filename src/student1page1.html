@@ -4,10 +4,626 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>FAQ</title>
+        <link rel="stylesheet" href="css/style.css">
         <meta name="author" content="Thibeau Aerts" />
     </head>
     <body class="student1">
-        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Autem ea, earum illum incidunt ipsa ipsam laudantium, libero quisquam
-            quod ratione repellendus sapiente similique, sit vel velit voluptas voluptatem voluptatum. Inventore!</p>
+        <section class="py-5">
+            <div class="container">
+                <div class="row d-flex">
+                    <div class="col-12 col-lg-8 mx-auto">
+                        <h2 class="text-center mb-4">FAQ</h2>
+                        <div class="mx-auto mb-5">
+                            <div class="row mb-5">
+                                <div class="col-12 col-md-6 col-lg-3 mb-3">
+                                    <a href="#ticketReservation">
+                                        <button class="btn btn-light w-100 p-4">
+                                            <i class="fas fa-ticket-alt FAQ_icon"></i>
+                                            <p class="h5 fw-bold mb-0 mt-2">Ticket Reserveringen</p>
+                                        </button>
+                                    </a>
+                                </div>
+                                <div class="col-12 col-md-6 col-lg-3 mb-3">
+                                    <a href="#showtimes">
+                                        <button class="btn btn-light w-100 p-4">
+                                            <i class="far fa-clock FAQ_icon"></i>
+                                            <p class="h5 fw-bold mb-0 mt-2">Voorstellingen Programma's</p>
+                                        </button>
+                                    </a>
+                                </div>
+                                <div class="col-12 col-md-6 col-lg-3 mb-3">
+                                    <a href="#snacks">
+                                        <button class="btn btn-light w-100 p-4">
+                                            <i class="fa-solid fa-cookie-bite FAQ_icon"></i>
+                                            <p class="h5 fw-bold mb-0 mt-2">Snacks en Drankjes</p>
+                                        </button>
+                                    </a>
+                                </div>
+                                <div class="col-12 col-md-6 col-lg-3 mb-3">
+                                    <a href="#technicalSupport">
+                                        <button class="btn btn-light w-100 p-4">
+                                            <i class="fas fa-cogs FAQ_icon"></i>
+                                            <p class="h5 fw-bold mb-0 mt-2">Technische Ondersteuning</p>
+                                        </button>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="mx-auto">
+                                <h3 class="text-center mb-4" id="ticketReservation">Ticket Reserveringen</h3>
+                                <div class="accordion" id="ticketReservationsAccordion">
+                                    <!-- Vraag 1 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="ticketReservationHeadingOne">
+                                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#ticketReservationCollapseOne" aria-expanded="true" aria-controls="ticketReservationCollapseOne">
+                                                Hoe kan ik online tickets reserveren?
+                                            </button>
+                                        </h2>
+                                        <div id="ticketReservationCollapseOne" class="accordion-collapse collapse show" aria-labelledby="ticketReservationHeadingOne" data-bs-parent="#ticketReservationsAccordion">
+                                            <div class="accordion-body">
+                                                Online tickets kunnen worden gereserveerd via onze officiële website of mobiele app. Selecteer de film, datum en tijd van de voorstelling, kies uw stoelen en voltooi de betaling om uw reservering te bevestigen.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 2 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="ticketReservationHeadingTwo">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ticketReservationCollapseTwo" aria-expanded="false" aria-controls="ticketReservationCollapseTwo">
+                                                Hoe kan ik online tickets annuleren of wijzigen?
+                                            </button>
+                                        </h2>
+                                        <div id="ticketReservationCollapseTwo" class="accordion-collapse collapse" aria-labelledby="ticketReservationHeadingTwo" data-bs-parent="#ticketReservationsAccordion">
+                                            <div class="accordion-body">
+                                                U kunt online gekochte tickets annuleren of wijzigen via uw account op onze website of mobiele app. Zoek de reservering op en volg de instructies om de gewenste wijzigingen aan te brengen.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 3 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="ticketReservationHeadingThree">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ticketReservationCollapseThree" aria-expanded="false" aria-controls="ticketReservationCollapseThree">
+                                                Zijn er extra kosten verbonden aan online ticketreserveringen?
+                                            </button>
+                                        </h2>
+                                        <div id="ticketReservationCollapseThree" class="accordion-collapse collapse" aria-labelledby="ticketReservationHeadingThree" data-bs-parent="#ticketReservationsAccordion">
+                                            <div class="accordion-body">
+                                                Ja, er kunnen servicekosten van toepassing zijn op online ticketreserveringen. Deze kosten worden duidelijk weergegeven tijdens het boekingsproces voordat u uw betaling voltooit.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 4 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="ticketReservationHeadingFour">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ticketReservationCollapseFour" aria-expanded="false" aria-controls="ticketReservationCollapseFour">
+                                                Kan ik tickets voor verschillende films tegelijk reserveren?
+                                            </button>
+                                        </h2>
+                                        <div id="ticketReservationCollapseFour" class="accordion-collapse collapse" aria-labelledby="ticketReservationHeadingFour" data-bs-parent="#ticketReservationsAccordion">
+                                            <div class="accordion-body">
+                                                Ja, u kunt tickets voor meerdere films tegelijk reserveren, zolang de voorstellingstijden elkaar niet overlappen.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 5 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="ticketReservationHeadingFive">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ticketReservationCollapseFive" aria-expanded="false" aria-controls="ticketReservationCollapseFive">
+                                                Moet ik online gekochte tickets afdrukken of kan ik ze op mijn telefoon tonen?
+                                            </button>
+                                        </h2>
+                                        <div id="ticketReservationCollapseFive" class="accordion-collapse collapse" aria-labelledby="ticketReservationHeadingFive" data-bs-parent="#ticketReservationsAccordion">
+                                            <div class="accordion-body">
+                                                U kunt ervoor kiezen om uw tickets af te drukken of om ze op uw smartphone te tonen bij de ingang van de bioscoop. Zorg ervoor dat de QR-code duidelijk zichtbaar is voor het scannen.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 6 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="ticketReservationHeadingSix">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ticketReservationCollapseSix" aria-expanded="false" aria-controls="ticketReservationCollapseSix">
+                                                Worden er reserveringskosten in rekening gebracht als ik tickets aan de kassa koop?
+                                            </button>
+                                        </h2>
+                                        <div id="ticketReservationCollapseSix" class="accordion-collapse collapse" aria-labelledby="ticketReservationHeadingSix" data-bs-parent="#ticketReservationsAccordion">
+                                            <div class="accordion-body">
+                                                Nee, er worden geen reserveringskosten in rekening gebracht voor tickets die rechtstreeks aan de kassa worden gekocht. Deze kosten zijn alleen van toepassing op online reserveringen.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 7 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="ticketReservationHeadingSeven">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ticketReservationCollapseSeven" aria-expanded="false" aria-controls="ticketReservationCollapseSeven">
+                                                Kan ik mijn stoel kiezen tijdens het online reserveren?
+                                            </button>
+                                        </h2>
+                                        <div id="ticketReservationCollapseSeven" class="accordion-collapse collapse" aria-labelledby="ticketReservationHeadingSeven" data-bs-parent="#ticketReservationsAccordion">
+                                            <div class="accordion-body">
+                                                Ja, u kunt uw stoelen kiezen tijdens het online reserveringsproces. Het systeem geeft beschikbare stoelen weer en u kunt de gewenste stoelen selecteren voordat u uw reservering bevestigt.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 8 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="ticketReservationHeadingEight">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ticketReservationCollapseEight" aria-expanded="false" aria-controls="ticketReservationCollapseEight">
+                                                Hoe kan ik een reserveringsbevestiging ontvangen na het boeken van mijn tickets?
+                                            </button>
+                                        </h2>
+                                        <div id="ticketReservationCollapseEight" class="accordion-collapse collapse" aria-labelledby="ticketReservationHeadingEight" data-bs-parent="#ticketReservationsAccordion">
+                                            <div class="accordion-body">
+                                                Na het voltooien van uw online reservering ontvangt u een bevestigingsmail op het opgegeven e-mailadres. Deze bevestiging dient als uw bewijs van reservering.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 9 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="ticketReservationHeadingNine">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ticketReservationCollapseNine" aria-expanded="false" aria-controls="ticketReservationCollapseNine">
+                                                Kan ik mijn reservering op elk moment bekijken of wijzigen?
+                                            </button>
+                                        </h2>
+                                        <div id="ticketReservationCollapseNine" class="accordion-collapse collapse" aria-labelledby="ticketReservationHeadingNine" data-bs-parent="#ticketReservationsAccordion">
+                                            <div class="accordion-body">
+                                                Ja, u kunt uw reservering bekijken en wijzigen door in te loggen op uw account op onze website of mobiele app. Zorg ervoor dat u de benodigde wijzigingen ruim voor de voorstelling doorvoert.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 10 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="ticketReservationHeadingTen">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#ticketReservationCollapseTen" aria-expanded="false" aria-controls="ticketReservationCollapseTen">
+                                                Wat moet ik doen als ik mijn reserveringsbevestiging niet heb ontvangen?
+                                            </button>
+                                        </h2>
+                                        <div id="ticketReservationCollapseTen" class="accordion-collapse collapse" aria-labelledby="ticketReservationHeadingTen" data-bs-parent="#ticketReservationsAccordion">
+                                            <div class="accordion-body">
+                                                Als u uw reserveringsbevestiging niet hebt ontvangen, controleer dan eerst uw spam- of junkmailmap. Als u de bevestiging nog steeds niet kunt vinden, neem dan contact op met onze klantenservice voor assistentie.
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <h3 class="text-center mb-4 mt-5" id="showtimes">Voorstellingen & Programma's</h3>
+                                <div class="accordion" id="showtimesAccordion">
+                                    <!-- Vraag 1 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="showtimesHeadingOne">
+                                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#showtimesCollapseOne" aria-expanded="true" aria-controls="showtimesCollapseOne">
+                                                Hoe kan ik de voorstellingstijden controleren?
+                                            </button>
+                                        </h2>
+                                        <div id="showtimesCollapseOne" class="accordion-collapse collapse show" aria-labelledby="showtimesHeadingOne" data-bs-parent="#showtimesAccordion">
+                                            <div class="accordion-body">
+                                                U kunt de voorstellingstijden controleren op onze website, mobiele app of bij de bioscoop zelf. We updaten regelmatig ons programma om wijzigingen en speciale evenementen weer te geven.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 2 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="showtimesHeadingTwo">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#showtimesCollapseTwo" aria-expanded="false" aria-controls="showtimesCollapseTwo">
+                                                Hoe lang van tevoren worden de voorstellingstijden bekendgemaakt?
+                                            </button>
+                                        </h2>
+                                        <div id="showtimesCollapseTwo" class="accordion-collapse collapse" aria-labelledby="showtimesHeadingTwo" data-bs-parent="#showtimesAccordion">
+                                            <div class="accordion-body">
+                                                We maken de voorstellingstijden doorgaans enkele dagen tot een week van tevoren bekend. Dit stelt onze klanten in staat om hun plannen dienovereenkomstig te maken.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 3 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="showtimesHeadingThree">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#showtimesCollapseThree" aria-expanded="false" aria-controls="showtimesCollapseThree">
+                                                Worden voorstellingstijden gewijzigd op feestdagen?
+                                            </button>
+                                        </h2>
+                                        <div id="showtimesCollapseThree" class="accordion-collapse collapse" aria-labelledby="showtimesHeadingThree" data-bs-parent="#showtimesAccordion">
+                                            <div class="accordion-body">
+                                                Op feestdagen kunnen er wijzigingen zijn in de voorstellingstijden. We raden aan om onze website of mobiele app te raadplegen voor de meest actuele informatie over het programma tijdens feestdagen.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 4 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="showtimesHeadingFour">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#showtimesCollapseFour" aria-expanded="false" aria-controls="showtimesCollapseFour">
+                                                Hoe lang duurt een gemiddelde filmvoorstelling?
+                                            </button>
+                                        </h2>
+                                        <div id="showtimesCollapseFour" class="accordion-collapse collapse" aria-labelledby="showtimesHeadingFour" data-bs-parent="#showtimesAccordion">
+                                            <div class="accordion-body">
+                                                De duur van een filmvoorstelling varieert afhankelijk van de lengte van de film zelf. Over het algemeen duurt een filmvoorstelling tussen de 2 en 3 uur, inclusief trailers en reclame.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 5 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="showtimesHeadingFive">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#showtimesCollapseFive" aria-expanded="false" aria-controls="showtimesCollapseFive">
+                                                Kan ik mijn tickets voor een bepaalde voorstelling vooraf reserveren?
+                                            </button>
+                                        </h2>
+                                        <div id="showtimesCollapseFive" class="accordion-collapse collapse" aria-labelledby="showtimesHeadingFive" data-bs-parent="#showtimesAccordion">
+                                            <div class="accordion-body">
+                                                Ja, u kunt uw tickets voor een specifieke voorstelling vooraf reserveren via onze website of mobiele app. Dit garandeert uw plaatsen voor de gewenste vertoning.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 6 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="showtimesHeadingSix">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#showtimesCollapseSix" aria-expanded="false" aria-controls="showtimesCollapseSix">
+                                                Hoe vaak worden de voorstellingstijden bijgewerkt?
+                                            </button>
+                                        </h2>
+                                        <div id="showtimesCollapseSix" class="accordion-collapse collapse" aria-labelledby="showtimesHeadingSix" data-bs-parent="#showtimesAccordion">
+                                            <div class="accordion-body">
+                                                We werken onze voorstellingstijden regelmatig bij om eventuele wijzigingen of toevoegingen aan het programma weer te geven. Controleer regelmatig onze website of mobiele app voor de meest recente informatie.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 7 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="showtimesHeadingSeven">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#showtimesCollapseSeven" aria-expanded="false" aria-controls="showtimesCollapseSeven">
+                                                Zijn er speciale vertoningen of evenementen beschikbaar?
+                                            </button>
+                                        </h2>
+                                        <div id="showtimesCollapseSeven" class="accordion-collapse collapse" aria-labelledby="showtimesHeadingSeven" data-bs-parent="#showtimesAccordion">
+                                            <div class="accordion-body">
+                                                Ja, we organiseren regelmatig speciale vertoningen en evenementen, zoals filmpremières, filmfestivals, en thema-avonden. Bekijk onze website of mobiele app voor aankomende evenementen.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 8 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="showtimesHeadingEight">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#showtimesCollapseEight" aria-expanded="false" aria-controls="showtimesCollapseEight">
+                                                Wat moet ik doen als een voorstelling is uitverkocht?
+                                            </button>
+                                        </h2>
+                                        <div id="showtimesCollapseEight" class="accordion-collapse collapse" aria-labelledby="showtimesHeadingEight" data-bs-parent="#showtimesAccordion">
+                                            <div class="accordion-body">
+                                                Als een voorstelling is uitverkocht, kunt u overwegen om tickets voor een andere vertoning te kopen of op een later tijdstip terug te komen om te zien of er extra tickets beschikbaar zijn door annuleringen of wijzigingen.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 9 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="showtimesHeadingNine">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#showtimesCollapseNine" aria-expanded="false" aria-controls="showtimesCollapseNine">
+                                                Zijn er speciale tarieven voor bepaalde voorstellingen?
+                                            </button>
+                                        </h2>
+                                        <div id="showtimesCollapseNine" class="accordion-collapse collapse" aria-labelledby="showtimesHeadingNine" data-bs-parent="#showtimesAccordion">
+                                            <div class="accordion-body">
+                                                Ja, we bieden vaak speciale tarieven voor bepaalde voorstellingen, zoals matineevoorstellingen of voorstellingen op doordeweekse dagen. Controleer onze website of mobiele app voor de laatste aanbiedingen.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 10 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="showtimesHeadingTen">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#showtimesCollapseTen" aria-expanded="false" aria-controls="showtimesCollapseTen">
+                                                Kan ik vooraf reserveren voor speciale evenementen?
+                                            </button>
+                                        </h2>
+                                        <div id="showtimesCollapseTen" class="accordion-collapse collapse" aria-labelledby="showtimesHeadingTen" data-bs-parent="#showtimesAccordion">
+                                            <div class="accordion-body">
+                                                Ja, voor speciale evenementen en vertoningen kunt u vaak vooraf reserveren om zeker te zijn van uw plaatsen. Raadpleeg onze website of mobiele app voor beschikbaarheid en reserveringsinstructies.
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <h3 class="text-center mb-4 mt-5" id="snacks">Snacks en Drankjes</h3>
+                                <div class="accordion" id="snacksAccordion">
+                                    <!-- Vraag 1 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="snacksHeadingOne">
+                                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#snacksCollapseOne" aria-expanded="true" aria-controls="snacksCollapseOne">
+                                                Welke snacks en drankjes zijn beschikbaar?
+                                            </button>
+                                        </h2>
+                                        <div id="snacksCollapseOne" class="accordion-collapse collapse show" aria-labelledby="snacksHeadingOne" data-bs-parent="#snacksAccordion">
+                                            <div class="accordion-body">
+                                                We bieden een assortiment aan snacks en drankjes, waaronder popcorn, frisdrank, snoep, nacho's, en meer. Speciale dieetwensen, zoals glutenvrij of veganistisch, kunnen ook worden ondergebracht.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 2 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="snacksHeadingTwo">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#snacksCollapseTwo" aria-expanded="false" aria-controls="snacksCollapseTwo">
+                                                Wat zijn de prijzen van de snacks en drankjes?
+                                            </button>
+                                        </h2>
+                                        <div id="snacksCollapseTwo" class="accordion-collapse collapse" aria-labelledby="snacksHeadingTwo" data-bs-parent="#snacksAccordion">
+                                            <div class="accordion-body">
+                                                De prijzen van snacks en drankjes variëren afhankelijk van het item en de grootte. U kunt onze menukaart bekijken op de website of bij de concessiestand in de bioscoop voor actuele prijzen.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 3 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="snacksHeadingThree">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#snacksCollapseThree" aria-expanded="false" aria-controls="snacksCollapseThree">
+                                                Zijn er gezonde opties beschikbaar naast reguliere snacks?
+                                            </button>
+                                        </h2>
+                                        <div id="snacksCollapseThree" class="accordion-collapse collapse" aria-labelledby="snacksHeadingThree" data-bs-parent="#snacksAccordion">
+                                            <div class="accordion-body">
+                                                Ja, naast reguliere snacks bieden we ook gezonde opties aan, zoals vers fruit, groentesnacks en drankjes met weinig suiker. We streven ernaar om voor elk wat wils te hebben.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 4 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="snacksHeadingFour">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#snacksCollapseFour" aria-expanded="false" aria-controls="snacksCollapseFour">
+                                                Kan ik mijn eigen snacks en drankjes meenemen naar de bioscoop?
+                                            </button>
+                                        </h2>
+                                        <div id="snacksCollapseFour" class="accordion-collapse collapse" aria-labelledby="snacksHeadingFour" data-bs-parent="#snacksAccordion">
+                                            <div class="accordion-body">
+                                                In de meeste gevallen is het niet toegestaan om uw eigen snacks en drankjes mee te nemen naar de bioscoop. We vragen onze klanten om hun aankopen te doen bij onze concessiestand om de bioscoopervaring voor iedereen aangenaam te houden.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 5 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="snacksHeadingFive">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#snacksCollapseFive" aria-expanded="false" aria-controls="snacksCollapseFive">
+                                                Zijn er speciale deals of aanbiedingen beschikbaar voor snacks?
+                                            </button>
+                                        </h2>
+                                        <div id="snacksCollapseFive" class="accordion-collapse collapse" aria-labelledby="snacksHeadingFive" data-bs-parent="#snacksAccordion">
+                                            <div class="accordion-body">
+                                                Ja, we bieden regelmatig speciale deals en aanbiedingen aan voor snacks en drankjes, zoals combinatieaanbiedingen met popcorn en frisdrank. Houd onze website of mobiele app in de gaten voor de laatste aanbiedingen.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 6 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="snacksHeadingSix">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#snacksCollapseSix" aria-expanded="false" aria-controls="snacksCollapseSix">
+                                                Kan ik snacks en drankjes vooraf bestellen?
+                                            </button>
+                                        </h2>
+                                        <div id="snacksCollapseSix" class="accordion-collapse collapse" aria-labelledby="snacksHeadingSix" data-bs-parent="#snacksAccordion">
+                                            <div class="accordion-body">
+                                                Op dit moment bieden we geen mogelijkheid om snacks en drankjes vooraf te bestellen. U kunt uw aankopen doen bij de concessiestand voorafgaand aan de filmvoorstelling.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 7 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="snacksHeadingSeven">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#snacksCollapseSeven" aria-expanded="false" aria-controls="snacksCollapseSeven">
+                                                Zijn er vegetarische of veganistische opties beschikbaar?
+                                            </button>
+                                        </h2>
+                                        <div id="snacksCollapseSeven" class="accordion-collapse collapse" aria-labelledby="snacksHeadingSeven" data-bs-parent="#snacksAccordion">
+                                            <div class="accordion-body">
+                                                Ja, we bieden vegetarische en veganistische opties aan, zoals popcorn zonder boter, groentesnacks en drankjes zonder zuivelproducten. Informeer bij onze concessiestand naar de beschikbare opties.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 8 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="snacksHeadingEight">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#snacksCollapseEight" aria-expanded="false" aria-controls="snacksCollapseEight">
+                                                Mag ik snacks en drankjes meenemen naar de filmzaal?
+                                            </button>
+                                        </h2>
+                                        <div id="snacksCollapseEight" class="accordion-collapse collapse" aria-labelledby="snacksHeadingEight" data-bs-parent="#snacksAccordion">
+                                            <div class="accordion-body">
+                                                Ja, u mag snacks en drankjes meenemen naar de filmzaal die u bij onze concessiestand heeft gekocht. We vragen onze klanten echter om hun consumptie tot een minimum te beperken om anderen niet te storen.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 9 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="snacksHeadingNine">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#snacksCollapseNine" aria-expanded="false" aria-controls="snacksCollapseNine">
+                                                Hoe kan ik betalen voor mijn snacks en drankjes?
+                                            </button>
+                                        </h2>
+                                        <div id="snacksCollapseNine" class="accordion-collapse collapse" aria-labelledby="snacksHeadingNine" data-bs-parent="#snacksAccordion">
+                                            <div class="accordion-body">
+                                                U kunt betalen voor uw snacks en drankjes met contant geld, creditcard of via contactloze betalingen zoals Apple Pay of Google Pay bij onze concessiestand.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 10 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="snacksHeadingTen">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#snacksCollapseTen" aria-expanded="false" aria-controls="snacksCollapseTen">
+                                                Zijn er speciale drankjes beschikbaar, zoals alcoholische dranken?
+                                            </button>
+                                        </h2>
+                                        <div id="snacksCollapseTen" class="accordion-collapse collapse" aria-labelledby="snacksHeadingTen" data-bs-parent="#snacksAccordion">
+                                            <div class="accordion-body">
+                                                Ja, we bieden een selectie aan alcoholische dranken aan, zoals bier en wijn, op geselecteerde locaties. Alleen personen ouder dan 18 jaar mogen alcoholische dranken kopen en consumeren.
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <h3 class="text-center mb-4 mt-5" id="technicalSupport">Technische Ondersteuning</h3>
+                                <div class="accordion" id="technicalSupportAccordion">
+                                    <!-- Vraag 1 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="technicalSupportHeadingOne">
+                                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#technicalSupportCollapseOne" aria-expanded="true" aria-controls="technicalSupportCollapseOne">
+                                                Wat moet ik doen als mijn film vastloopt of stopt met afspelen?
+                                            </button>
+                                        </h2>
+                                        <div id="technicalSupportCollapseOne" class="accordion-collapse collapse show" aria-labelledby="technicalSupportHeadingOne" data-bs-parent="#technicalSupportAccordion">
+                                            <div class="accordion-body">
+                                                Als uw film vastloopt of stopt met afspelen, probeer dan de pagina te vernieuwen of de app te herstarten. Als het probleem aanhoudt, neem dan contact op met onze technische ondersteuning voor verdere assistentie.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 2 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="technicalSupportHeadingTwo">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#technicalSupportCollapseTwo" aria-expanded="false" aria-controls="technicalSupportCollapseTwo">
+                                                Wat moet ik doen als het geluid van de film niet goed is?
+                                            </button>
+                                        </h2>
+                                        <div id="technicalSupportCollapseTwo" class="accordion-collapse collapse" aria-labelledby="technicalSupportHeadingTwo" data-bs-parent="#technicalSupportAccordion">
+                                            <div class="accordion-body">
+                                                Als u problemen ondervindt met het geluid van de film, meld dit dan onmiddellijk aan het personeel. Ze zullen het probleem onderzoeken en proberen het geluid zo snel mogelijk te herstellen.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 3 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="technicalSupportHeadingThree">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#technicalSupportCollapseThree" aria-expanded="false" aria-controls="technicalSupportCollapseThree">
+                                                Wat moet ik doen als ik problemen heb met het laden van de film?
+                                            </button>
+                                        </h2>
+                                        <div id="technicalSupportCollapseThree" class="accordion-collapse collapse" aria-labelledby="technicalSupportHeadingThree" data-bs-parent="#technicalSupportAccordion">
+                                            <div class="accordion-body">
+                                                Als de film niet correct laadt, controleer dan uw internetverbinding en probeer het opnieuw. Als het probleem aanhoudt, neem dan contact op met onze technische ondersteuning voor verdere hulp.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 4 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="technicalSupportHeadingFour">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#technicalSupportCollapseFour" aria-expanded="false" aria-controls="technicalSupportCollapseFour">
+                                                Hoe kan ik ondertitels inschakelen tijdens het kijken naar een film?
+                                            </button>
+                                        </h2>
+                                        <div id="technicalSupportCollapseFour" class="accordion-collapse collapse" aria-labelledby="technicalSupportHeadingFour" data-bs-parent="#technicalSupportAccordion">
+                                            <div class="accordion-body">
+                                                De meeste films op ons platform bieden ondertitels. U kunt de optie voor ondertitels meestal vinden in de instellingen van de speler. Als u problemen ondervindt, neem dan contact op met onze technische ondersteuning.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 5 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="technicalSupportHeadingFive">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#technicalSupportCollapseFive" aria-expanded="false" aria-controls="technicalSupportCollapseFive">
+                                                Ik kan de film niet in HD-kwaliteit bekijken, wat moet ik doen?
+                                            </button>
+                                        </h2>
+                                        <div id="technicalSupportCollapseFive" class="accordion-collapse collapse" aria-labelledby="technicalSupportHeadingFive" data-bs-parent="#technicalSupportAccordion">
+                                            <div class="accordion-body">
+                                                Controleer eerst of uw internetverbinding snel genoeg is voor HD-streaming. Als dat het geval is, probeer dan uw browser of app bij te werken. Als het probleem aanhoudt, neem dan contact op met onze technische ondersteuning.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 6 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="technicalSupportHeadingSix">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#technicalSupportCollapseSix" aria-expanded="false" aria-controls="technicalSupportCollapseSix">
+                                                Wat moet ik doen als de website of app niet goed werkt?
+                                            </button>
+                                        </h2>
+                                        <div id="technicalSupportCollapseSix" class="accordion-collapse collapse" aria-labelledby="technicalSupportHeadingSix" data-bs-parent="#technicalSupportAccordion">
+                                            <div class="accordion-body">
+                                                Als onze website of app niet goed werkt, probeer dan de pagina te vernieuwen of de app opnieuw op te starten. Als het probleem aanhoudt, neem dan contact op met onze technische ondersteuning voor assistentie.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 7 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="technicalSupportHeadingSeven">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#technicalSupportCollapseSeven" aria-expanded="false" aria-controls="technicalSupportCollapseSeven">
+                                                Kan ik technische ondersteuning krijgen buiten kantooruren?
+                                            </button>
+                                        </h2>
+                                        <div id="technicalSupportCollapseSeven" class="accordion-collapse collapse" aria-labelledby="technicalSupportHeadingSeven" data-bs-parent="#technicalSupportAccordion">
+                                            <div class="accordion-body">
+                                                Onze technische ondersteuning is beschikbaar tijdens kantooruren. Als u buiten deze uren assistentie nodig heeft, kunt u een e-mail sturen naar onze ondersteuningsafdeling en zij zullen uw vraag zo snel mogelijk beantwoorden.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 8 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="technicalSupportHeadingEight">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#technicalSupportCollapseEight" aria-expanded="false" aria-controls="technicalSupportCollapseEight">
+                                                Hoe lang duurt het voordat ik een reactie krijg van technische ondersteuning?
+                                            </button>
+                                        </h2>
+                                        <div id="technicalSupportCollapseEight" class="accordion-collapse collapse" aria-labelledby="technicalSupportHeadingEight" data-bs-parent="#technicalSupportAccordion">
+                                            <div class="accordion-body">
+                                                We streven ernaar om alle vragen zo snel mogelijk te beantwoorden. Over het algemeen kunt u binnen 24 uur een reactie verwachten, afhankelijk van de drukte en complexiteit van uw vraag.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 9 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="technicalSupportHeadingNine">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#technicalSupportCollapseNine" aria-expanded="false" aria-controls="technicalSupportCollapseNine">
+                                                Kan technische ondersteuning mijn probleem op afstand oplossen?
+                                            </button>
+                                        </h2>
+                                        <div id="technicalSupportCollapseNine" class="accordion-collapse collapse" aria-labelledby="technicalSupportHeadingNine" data-bs-parent="#technicalSupportAccordion">
+                                            <div class="accordion-body">
+                                                In sommige gevallen kan onze technische ondersteuning uw probleem op afstand oplossen door middel van telefonische begeleiding of externe toegang tot uw apparaat. Dit hangt echter af van de aard van het probleem.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vraag 10 -->
+                                    <div class="accordion-item">
+                                        <h2 class="accordion-header" id="technicalSupportHeadingTen">
+                                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#technicalSupportCollapseTen" aria-expanded="false" aria-controls="technicalSupportCollapseTen">
+                                                Wat moet ik doen als ik mijn wachtwoord ben vergeten?
+                                            </button>
+                                        </h2>
+                                        <div id="technicalSupportCollapseTen" class="accordion-collapse collapse" aria-labelledby="technicalSupportHeadingTen" data-bs-parent="#technicalSupportAccordion">
+                                            <div class="accordion-body">
+                                                Als u uw wachtwoord bent vergeten, kunt u gebruikmaken van de optie "Wachtwoord vergeten" op onze website of mobiele app. Volg de instructies om uw wachtwoord opnieuw in te stellen. Als u hulp nodig heeft, neem dan contact op met onze technische ondersteuning.
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
     </body>
+    <script src="js/bootstrap.bundle.min.js"></script>
+
 </html>
