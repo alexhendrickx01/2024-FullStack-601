@@ -13,3 +13,106 @@
     }
   }
 }
+
+.titel{
+  height: 800px;
+  width: 100%;
+  background-image:url("../assets/Index-assets/1.jpg");
+  background-size: cover;
+  background-position: center;
+  h1{
+   text-shadow: 3px 3px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+    margin-bottom: 300px;
+  }
+  h2{
+    margin-bottom: 150px;
+    color: #fff;
+    text-shadow:3px 3px 0 #000,-1px -1px 0 #000,  1px -1px 0 #000,-1px 1px 0 #000,1px 1px 0 #000;
+  }
+}
+.binnenkort{
+  height: 100%;
+  width:100% ;
+  margin-top:645px;
+  background-image: url('../assets/Index-assets/Cirkel.svg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center ;
+  h1{
+   margin-bottom: 600px;
+    color: #fff;
+    text-shadow:3px 3px 0 #000,-1px -1px 0 #000,  1px -1px 0 #000,-1px 1px 0 #000,1px 1px 0 #000;
+  }
+}
+
+.carousel-container{
+  margin-top:100px;
+}
+.knop1{
+  margin-bottom: 50px;
+  width: auto;
+  a{
+    width: 300px;
+  }
+}
+
+.nutezien{
+  margin-top: 1500px;
+width: 101%;
+  height: 100%;
+
+  background: rgb(164,42,54);
+  background: linear-gradient(180deg, rgba(164,42,54,1) 10%, rgba(50,55,113,1) 100%);
+
+  h1{
+
+    margin-bottom: 50px;
+    color: #fff;
+    text-shadow: 3px 3px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+  }
+  div{
+    padding-right: 20px;
+    padding-left: 20px;
+    div{
+color: white;
+   padding-bottom: 100px;
+    }
+  }
+}
+
+.knop2{
+margin-bottom: 270px;
+  width: auto;
+  a{
+  width: 300px;
+  }
+}
+
+footer{
+  ul{
+    li{
+  a{
+    color: white !important;
+
+  }
+
+    }
+
+
+  }
+  p{
+    color: white;
+  }
+  a{
+    color: white;
+  }
+
+  padding-top: 300px;
+}
+
+
+
+
+
