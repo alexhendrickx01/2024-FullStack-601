@@ -1,13 +1,23 @@
 // override BS5 variables and add custom variables
 @import url('https://fonts.googleapis.com/css2?family=Heebo&family=Smooch+Sans&display=swap');
 
+//kleuren project
+
+$primary: #430B18;
+$secondary: green;
+$text_color: white;
+
+
 //kleuren voor de gradient
 $Rood1: #A42A36;
 $Rood3: #7E1925;
 $Rood2: #430B18;
 
 //kleur voor navbar
-$Midnight-green: #215062;
+$navbar-light-color: $text_color;
+$navbar-light-hover-color: darken($text_color, 50%);
+$navbar-light-active-color: $text_color;
+
 
 //kleur voor buttons
 $Claret: #6E112E;

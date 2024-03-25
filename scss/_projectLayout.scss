@@ -1,1 +1,15 @@
 // basic layout of all pages
+@import "projectVariables";
+
+.navbar {
+  background-color: rgba(gray, 0.5);
+  backdrop-filter: blur(20px);
+
+  .nav-item {
+    .active {
+      background-color: $Rood3;
+      font-weight: bold;
+      border-radius: 5px;
+    }
+  }
+}
