@@ -3,6 +3,35 @@
   // Name student 2:Maxim Balaban
   background: rgb(164,42,54);
   background: linear-gradient(180deg, rgba(164,42,54,1) 10%, rgba(50,55,113,1) 100%);
+  .contact{
+    h1{
+      padding-top: 100px;
+      color: white;
+    }
+    .form{
+      .invul{
+        margin:auto;
+        label{
+          color:white;
+        }
+
+      }
+      .info{
+        margin: auto;
+        color: white;
+        text-align: center;
+padding-bottom: 10px ;
+      }
+      li{
+        a{
+          color:white !important;
+        }
+
+      }
+
+    }
+
+  }
 }
 
 
