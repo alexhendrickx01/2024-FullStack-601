@@ -1,4 +1,57 @@
 .student3 {
   // unique code for student 3
-  // Name student 3:
+  // Name student 3: Robbe Claes
+  .carousel-item {
+    position: relative;
+  }
+
+  .film-inleiding {
+    position: absolute;
+    top: 30px;
+    left: 15%;
+    background-color: rgba(0, 0, 0, .5);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    opacity: 0;
+    transition: 400ms;
+  }
+
+  .carousel-item:hover > .film-inleiding {
+    opacity: 1;
+    transition: 400ms;
+  }
+
+  .carousel-item:hover > .img-film {
+    filter: brightness(65%);
+    transition: 400ms;
+  }
+
+  .kijkwijzer-rating {
+    width: 35px;
+    height: 35px;
+    margin-top: 10px;
+    margin-right: 22px;
+    opacity: 0;
+    transition: 400ms;
+  }
+
+  .card-btn {
+    opacity: 0;
+    transition: 400ms;
+  }
+
+  .card-img-top {
+    transition: 400ms;
+  }
+
+  .film1:hover > .card-img-top{
+    filter: brightness(65%);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    transition: 400ms;
+  }
+  .film1:hover > .card-btn,.film1:hover > .kijkwijzer-rating {
+    opacity: 1;
+    transition: 500ms;
+  }
 }
