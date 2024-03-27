@@ -51,7 +51,7 @@
   margin-top:100px;
 }
 .knop1{
-  margin-bottom: 50px;
+  margin-bottom: 100px;
   width: auto;
   a{
     width: 300px;
@@ -59,9 +59,10 @@
 }
 
 .nutezien{
-  margin-top: 1500px;
-width: 101%;
-  height: 100%;
+  margin-top: 1450px;
+  width: 101%;
+  height: auto;
+
 
   background: rgb(164,42,54);
   background: linear-gradient(180deg, rgba(164,42,54,1) 10%, rgba(50,55,113,1) 100%);
@@ -83,14 +84,17 @@ color: white;
 }
 
 .knop2{
-margin-bottom: 270px;
+margin-bottom: 10px;
   width: auto;
+
   a{
   width: 300px;
   }
 }
 
 footer{
+  background-color: rgba(50,55,113,1);
+  width: 100%;
   ul{
     li{
   a{
@@ -111,6 +115,7 @@ footer{
 
   padding-top: 300px;
 }
+
 
 
 
