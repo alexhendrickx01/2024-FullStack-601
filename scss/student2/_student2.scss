@@ -43,22 +43,39 @@ padding-bottom: 10px ;
     padding-top: 50px;
     color: white;
   }
-  .card{
-    background-color: #c0c0c0;
-
+  .card {
+    position: relative;
   }
 
-  .card-info {
-    display: none;
-  }
-  .card-text{
-    display: none;
-  }
-
-
-  .card:hover .card-text{
+  .card-text {
     display: block;
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    transition: opacity 0.3s ease;
   }
+.kaart{
+  margin-bottom: 30px;
+}
+  .card:hover .card-text {
+    opacity: 1;
+  }
+
+  .card:hover {
+    transform: scale(1.05);
+    transition: transform 0.9s ease;
+  }
+
+  .card:hover img,
+  .card:hover h3 {
+    visibility: hidden;
+  }
+
+
+
+
 
   .info{
     padding-top:100px  ;
