@@ -56,7 +56,9 @@ padding-bottom: 10px ;
     transform: translate(-50%, -50%);
     transition: opacity 0.3s ease;
   }
-
+.kaart{
+  margin-bottom: 30px;
+}
   .card:hover .card-text {
     opacity: 1;
   }
