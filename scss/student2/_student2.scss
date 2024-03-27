@@ -37,10 +37,39 @@ padding-bottom: 10px ;
 .evenementen{
 
   h1{
-    padding-top: 100px;
+    padding-top: 50px;
     color: white;
   }
+  .card{
+    background-color: #c0c0c0;
+
+  }
+
+  .card-info {
+    display: none;
+  }
+  .card-text{
+    display: none;
+  }
+
+
+  .card:hover .card-text{
+    display: block;
+  }
+
+  .info{
+    padding-top:100px  ;
+    color: white;
+    text-align: center;
+    ul{
+      list-style: none;
+    }
+
+  }
+  padding-bottom: 100px;
 }
+
+
 }
 
 
