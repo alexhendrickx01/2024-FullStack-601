@@ -6,14 +6,14 @@
   }
 
   .carousel-inner .carousel-item {
-    transition: transform 3s linear; /* Pas de overgangssnelheid hier aan (0.5s is een voorbeeld) */
+    transition: transform 60s linear; /* Pas de overgangssnelheid hier aan (0.5s is een voorbeeld) */
   }
 
   i {
-    font-size: 80px;
+    font-size: 120px;
   }
 
-  .pt-10 {
-    padding-top: 100px;
+  .pt-7 {
+    padding-top: 75px;
   }
 }
