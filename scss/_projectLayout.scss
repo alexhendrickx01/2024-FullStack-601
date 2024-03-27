@@ -7,7 +7,7 @@
 
   .nav-item {
     .active {
-      background-color: $Rood3;
+      background-color: $rood;
       font-weight: bold;
       border-radius: 5px;
     }
@@ -26,7 +26,7 @@
   }
   h2{
     margin-bottom: 150px;
-    color: #fff;
+    color: $text_color;
     text-shadow:3px 3px 0 #000,-1px -1px 0 #000,  1px -1px 0 #000,-1px 1px 0 #000,1px 1px 0 #000;
   }
 }
@@ -42,7 +42,7 @@
   justify-content: center ;
   h1{
    margin-bottom: 600px;
-    color: #fff;
+    color: $text_color;
     text-shadow:3px 3px 0 #000,-1px -1px 0 #000,  1px -1px 0 #000,-1px 1px 0 #000,1px 1px 0 #000;
   }
 }
@@ -63,7 +63,7 @@
 width: 101%;
   height: 100%;
 
-  background: rgb(164,42,54);
+  background: $rood;
   background: linear-gradient(180deg, rgba(164,42,54,1) 10%, rgba(50,55,113,1) 100%);
 
   h1{
@@ -94,7 +94,7 @@ footer{
   ul{
     li{
   a{
-    color: white !important;
+    color: $text_color !important;
 
   }
 
@@ -103,10 +103,10 @@ footer{
 
   }
   p{
-    color: white;
+    color: $text_color;
   }
   a{
-    color: white;
+    color: $text_color;
   }
 
   padding-top: 300px;
