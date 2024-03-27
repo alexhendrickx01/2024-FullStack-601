@@ -29,9 +29,7 @@
 
   $accordion_background: #C0C0C0;
 
-  .accordion-item {
-    border: 2px solid black;
-  }
+
 
   .accordion-button {
     background-color: $accordion_background;
@@ -53,6 +51,9 @@
   .card {
     background-color: $accordion_background;
     color: black;
+    .accordion-item {
+      border: 2px solid black;
+    }
   }
 
   .table, thead, tbody, tr, th, td {
