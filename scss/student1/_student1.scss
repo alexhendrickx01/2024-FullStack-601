@@ -1,13 +1,65 @@
+@import "../_projectVariables.scss";
 .student1 {
+
   // unique code for student 1
   // Name student 1: Thibeau Aerts
 
-  .social-icon {
+  background: rgb(164,42,54);
+  background: linear-gradient(180deg, rgba(164,42,54,1) 10%, rgba(50,55,113,1) 100%);
+  color: $text_color !important;
+  height: auto;
+
+  i {
     font-size: 32px;
     color: black;
   }
 
   .FAQ_icon {
     font-size: 25px;
+  }
+
+  .btn {
+    background-color: transparent;
+    color: $text_color;
+  }
+
+  .btn:hover {
+    background-color: $blauw;
+  }
+
+  $accordion_background: #C0C0C0;
+
+  .accordion-item {
+    border: 2px solid black;
+  }
+
+  .accordion-button {
+    background-color: $accordion_background;
+    color: black;
+  }
+
+  .accordion-collapse {
+    background-color: lighten($accordion_background, 10%);
+  }
+
+  .btn-secondary {
+    background-color: $blauw;
+  }
+
+  .btn-secondary:hover {
+    background-color: $rood;
+  }
+
+  .card {
+    background-color: $accordion_background;
+    color: black;
+  }
+
+  .table, thead, tbody, tr, th, td {
+    background-color: transparent;
+  }
+
+  .table {
+    border: 2px solid black;
   }
 }
