@@ -57,9 +57,9 @@
 
 
         <!-- header -->
-        <section class="bg-dark pt-10 text-light text-center">
+        <section class="bg-dark pt-7 text-light text-center">
             <div class="container">
-                <div class="d-flex flex-column">
+                <div class="row flex-column py-5">
                     <p class="m-0"><small class="text-secondary">lorem lorem</small></p>
                     <h1>THE CINEMA <span class="text-danger"> BLOG </span></h1>
                     <p class="lead">The best place to enjoy movies</p>
@@ -77,10 +77,18 @@
                         Subscribe to our BLOG
                     </h2>
 
-                    <div class="input-group col-md-6">
-                        <input type="text" class="form-control" placeholder="Enter Email" aria-label="Email">
-                        <button class="btn btn-dark btn-lg" type="button" id="button-addon2">SEND</button>
-                    </div>
+                    <form class="needs-validation input-group col-md-6 pt-3 pt-md-0">
+                        <input
+                            type="email"
+                            class="form-control"
+                            placeholder="Enter Email"
+                            aria-label="Email"
+                            id="inputEmail"
+                            required
+                        />
+                        <button class="btn btn-dark btn-lg" type="submit" id="button-addon2">SEND</button>
+                    </form>
+
                 </div>
             </div>
         </section>
@@ -107,7 +115,7 @@
                         <div class="card mb-5">
                             <img src="assets/student4/2.jpeg" class="card-img-top" alt="card2">
                             <div class="card-body text-center">
-                                <h5 class="card-title">Interview met de regisseur van onze nieuwste blockbuster</h5>
+                                <h5 class="card-title">Interview met regisseur van onze nieuwste blockbuster</h5>
                                 <p class="card-text"><small class="text-muted">Geplaatst op 21 maart 2024</small></p>
                                 <a href="#" class="btn btn-primary col">Lees Meer</a>
                             </div>
@@ -116,7 +124,7 @@
 
                     <!-- Blog Card 3 -->
                     <div class="col-md-6 col-lg-4">
-                        <div class="card mb-5">
+                        <div class="card mb-5 pb-md-4 pb-lg-0">
                             <img src="assets/student4/3.jpeg" class="card-img-top" alt="card3">
                             <div class="card-body text-center">
                                 <h5 class="card-title">Een kijkje achter de schermen bij onze filmprogrammering</h5>
