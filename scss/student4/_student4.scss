@@ -18,10 +18,27 @@
   }
 
   @media (min-width: 768px) {
-    .blogheight {
+    .blogheight-md {
       height: 400px;
     }
+
+    @media (min-width: 1068px) {
+      .blogheight-lg {
+        height: 370px;
+      }
+    }
+
+    @media (min-width: 1400px) {
+      .blogheight-xl {
+        height: 440px;
+      }
+    }
   }
+
+
+
+
+
 
 
 
