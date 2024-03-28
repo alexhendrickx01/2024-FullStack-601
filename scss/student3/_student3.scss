@@ -1,6 +1,9 @@
 .student3 {
   // unique code for student 3
   // Name student 3: Robbe Claes
+    background: rgb(164,42,54);
+    background: linear-gradient(180deg, rgba(164,42,54,1) 10%, rgba(50,55,113,1) 100%);
+
   .carousel-item {
     position: relative;
   }
@@ -53,5 +56,22 @@
   .film1:hover > .card-btn,.film1:hover > .kijkwijzer-rating {
     opacity: 1;
     transition: 500ms;
+  }
+  .rotate-90 {
+    transform: rotate(90deg);
+  }
+  .arrow-down {
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 24px;
+    color: white;
+  }
+  .half-screen {
+    height: 50vh;
+  }
+  .half-screen img {
+    width: 100%;
+    height: auto;
   }
 }
