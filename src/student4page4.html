@@ -55,11 +55,10 @@
         </nav>
 
 
-
         <!-- header -->
-        <section class="bg-dark pt-10 text-light text-center">
+        <section class="bg-dark pt-7 text-light text-center">
             <div class="container">
-                <div class="d-flex flex-column">
+                <div class="row flex-column py-5">
                     <p class="m-0"><small class="text-secondary">lorem lorem</small></p>
                     <h1>THE CINEMA <span class="text-danger"> BLOG </span></h1>
                     <p class="lead">The best place to enjoy movies</p>
@@ -68,22 +67,33 @@
         </section>
 
 
-
         <!-- subscription -->
         <section class="bg-primary text-light p-5">
             <div class="container">
-                <div class="d-md-flex justify-content-between align-items-center row">
+                <div class="d-md-flex justify-content-between align-items-center">
                     <h2 class="mb-3 mb-md-0 col-md text-center text-md-left">
                         Subscribe to our BLOG
                     </h2>
 
-                    <div class="input-group col-md-6">
-                        <input type="text" class="form-control" placeholder="Enter Email" aria-label="Email">
-                        <button class="btn btn-dark btn-lg" type="button" id="button-addon2">SEND</button>
-                    </div>
+                    <form class="needs-validation input-group col-md-6 pt-3 pt-md-0" novalidate>
+                        <input
+                            type="email"
+                            class="form-control"
+                            placeholder="Enter Email"
+                            aria-label="Email"
+                            id="inputEmail"
+                            required
+                        />
+                        <button class="btn btn-dark btn-lg" type="submit" id="button-submit">SEND</button>
+
+                    </form>
+
                 </div>
             </div>
         </section>
+
+
+
 
         <!-- blogposts -->
         <section class="p-5 pb-0">
@@ -91,115 +101,412 @@
                 <div class="row text-center">
 
                     <!-- Blog Card 1 -->
-                    <div class="col-md-6 col-lg-4">
-                        <div class="card mb-5">
+                    <div class="col-md-6 col-lg-4 my-3">
+                        <div class="card blogheight">
                             <img src="assets/student4/1.jpeg" class="card-img-top" alt="card1">
-                            <div class="card-body text-center">
+                            <div class="card-body py-md-3">
                                 <h5 class="card-title">10 Classic Films die je zeker moet zien</h5>
-                                <p class="card-text pt-lg-4"><small class="text-muted">Geplaatst op 21 maart 2024</small></p>
-                                <a href="#" class="btn btn-primary col">Lees Meer</a>
+                                <p class="card-text"><small class="text-muted">Geplaatst op 26 maart 2024</small></p>
+                                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal1">
+                                    Lees Meer
+                                </button>
+
+                                <!-- Modal 1 -->
+                                <div class="modal fade" id="modal1" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                                    <div class="modal-dialog modal-dialog-scrollable modal-lg">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h5 class="modal-title">10 Classic Films die je zeker moet zien</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <p>
+                                                    Stap terug in de tijd en dompel jezelf onder in de magie van het zilveren scherm met onze selectie van 10 klassieke films die een blijvende indruk hebben achtergelaten op de geschiedenis van cinema. Deze tijdloze meesterwerken hebben generaties vermaakt en blijven een onschatbare bron van inspiratie voor filmmakers en kijkers over de hele wereld.
+                                                </p>
+                                                <p>
+                                                    Van epische avonturen tot hartverscheurende romances, elk van deze films belichaamt de essentie van cinematografische grootsheid en laat een diepe indruk achter op de ziel van de kijker. Bereid je voor op een reis door de tijd terwijl we enkele van de meest iconische en invloedrijke films in de geschiedenis van de cinema verkennen.
+                                                </p>
+                                                <p>
+                                                    Klassiekers zoals "Casablanca" en "Gone with the Wind" nemen je mee naar een tijd van glamour en romantiek, terwijl films als "The Godfather" en "Citizen Kane" een meeslepende kijk bieden op de duistere kant van menselijke natuur en macht.
+                                                </p>
+                                                <p>
+                                                    Maar het zijn niet alleen de verhalen die deze films zo onvergetelijk maken; het is ook de buitengewone visuele en auditieve ervaring die ze bieden. Van adembenemende cinematografie tot onvergetelijke muzikale scores, elke film is een meesterwerk op zich, een tijdloze viering van de kunst van het filmmaken.
+                                                </p>
+                                                <p>
+                                                    Terwijl je jezelf verliest in de betoverende wereld van deze klassiekers, zul je merken dat hun impact verder reikt dan alleen entertainment. Ze weerspiegelen de tijdgeest van hun tijdperk en bieden inzicht in de menselijke ervaring op een manier die nog steeds relevant is, zelfs na tientallen jaren.
+                                                </p>
+                                                <p>
+                                                    Dus pak wat popcorn, nestel je in je favoriete stoel en laat je onderdompelen in de tijdloze pracht van deze 10 klassieke films. Of je nu een doorgewinterde filmliefhebber bent of gewoon op zoek bent naar een onvergetelijke kijkervaring, deze films zullen je zeker betoveren en inspireren, keer op keer.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
                             </div>
                         </div>
                     </div>
 
                     <!-- Blog Card 2 -->
-                    <div class="col-md-6 col-lg-4">
-                        <div class="card mb-5">
+                    <div class="col-md-6 col-lg-4 my-3">
+                        <div class="card blogheight">
                             <img src="assets/student4/2.jpeg" class="card-img-top" alt="card2">
                             <div class="card-body text-center">
-                                <h5 class="card-title">Interview met de regisseur van onze nieuwste blockbuster</h5>
-                                <p class="card-text"><small class="text-muted">Geplaatst op 21 maart 2024</small></p>
-                                <a href="#" class="btn btn-primary col">Lees Meer</a>
+                                <h5 class="card-title align-self-start">Interview met regisseur van onze nieuwste blockbuster</h5>
+                                <p class="card-text align-self-end"><small class="text-muted">Geplaatst op 24 maart 2024</small></p>
+                                <button type="button" class="btn btn-primary align-self-end" data-bs-toggle="modal" data-bs-target="#modal2">
+                                    Lees Meer
+                                </button>
+
+                                <!-- Modal 2 -->
+                                <div class="modal fade" id="modal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                                    <div class="modal-dialog modal-dialog-scrollable modal-lg">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h5 class="modal-title">Interview met regisseur van onze nieuwste blockbuster</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <p>
+                                                    Als de schermen verlicht worden en het publiek ademloos in hun stoelen zit, is het de visie van de regisseur die de kracht heeft om werelden tot leven te brengen en emoties te ontsteken. Met onze nieuwste blockbuster die de harten van kijkers verovert, hebben we het genoegen gehad om in gesprek te gaan met de meester achter de lens, de architect van ons epische avontuur.
+                                                </p>
+                                                <p>
+                                                    In een intiem interview deelt de regisseur zijn diepste inzichten en creatieve processen die hebben geleid tot het ontstaan van deze monumentale film. Van de vroege vonk van inspiratie tot de laatste frame van de productie, elke stap onthult een fascinerende reis die achter de schermen heeft plaatsgevonden.
+                                                </p>
+                                                <p>
+                                                    Wanneer gevraagd naar de oorsprong van het idee, verlicht de regisseur de kamer met zijn passie. "Het begon allemaal met een visie, een visie die verder reikte dan de grenzen van het scherm. Ik wilde een verhaal vertellen dat niet alleen het publiek vermaakte, maar hen ook inspireerde en uitdaagde om te dromen."
+                                                </p>
+                                                <p>
+                                                    Terwijl de camera's draaiden en de acteurs hun rollen vervulden, werd elke scène doordrenkt met de unieke stempel van de regisseur. "Het is niet alleen het vastleggen van beelden," legt hij uit, "maar het creëren van een wereld waarin kijkers kunnen verdwalen. Elk shot, elk detail draagt bij aan het weven van het verhaal."
+                                                </p>
+                                                <p>
+                                                    Maar achter de schermen waren er ook uitdagingen en momenten van twijfel. "Creativiteit komt niet zonder strijd," bekent de regisseur. "Er waren dagen van tegenspoed, maar juist in die momenten vonden we de kracht om door te zetten, om te blijven geloven in onze visie."
+                                                </p>
+                                                <p>
+                                                    Nu de film het witte doek raakt en de eerste reacties binnenstromen, is de regisseur nederig in zijn ontvangst van lof en kritiek. "Het is een eer om te zien hoe ons werk mensen raakt," zegt hij, "maar het is ook een herinnering aan het voortdurende streven naar perfectie, naar het volgende grote avontuur."
+                                                </p>
+                                                <p>
+                                                    Terwijl het interview ten einde loopt en de regisseur terugkeert naar zijn wereld van verbeelding en creatie, blijft zijn boodschap resoneren. Voor hem is film niet alleen entertainment; het is een reis, een reis die ons uitdaagt, betovert en verbindt. En met elke nieuwe blockbuster blijft hij trouw aan zijn missie: om verhalen te vertellen die de wereld veranderen, één frame per keer.
+                                                </p>
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
 
                     <!-- Blog Card 3 -->
-                    <div class="col-md-6 col-lg-4">
-                        <div class="card mb-5">
+                    <div class="col-md-6 col-lg-4 my-3">
+                        <div class="card blogheight">
                             <img src="assets/student4/3.jpeg" class="card-img-top" alt="card3">
                             <div class="card-body text-center">
                                 <h5 class="card-title">Een kijkje achter de schermen bij onze filmprogrammering</h5>
-                                <p class="card-text"><small class="text-muted">Geplaatst op 21 maart 2024</small></p>
-                                <a href="#" class="btn btn-primary col">Lees Meer</a>
+                                <p class="card-text"><small class="text-muted">Geplaatst op 15 maart 2024</small></p>
+                                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal3">
+                                    Lees Meer
+                                </button>
+
+                                <!-- Modal 3 -->
+                                <div class="modal fade" id="modal3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                                    <div class="modal-dialog modal-dialog-scrollable modal-lg">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h5 class="modal-title">Een kijkje achter de schermen bij onze filmprogrammering</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <p>
+                                                    Stap achter de schermen en ontdek het intrigerende proces dat ten grondslag ligt aan onze filmprogrammering. Als curatoren van verhalen en emoties streven we ernaar een diverse en boeiende selectie van films aan te bieden die het publiek inspireren, uitdagen en vermaken.
+                                                </p>
+                                                <p>
+                                                    Van het selecteren van de juiste films tot het samenstellen van boeiende thematische programma's, elk aspect van onze filmprogrammering wordt zorgvuldig overwogen om een onvergetelijke kijkervaring te bieden. We duiken diep in de rijke en gevarieerde wereld van cinema, op zoek naar verborgen pareltjes en bekende meesterwerken die het verdienen om opnieuw ontdekt te worden.
+                                                </p>
+                                                <p>
+                                                    Onze passie voor film drijft ons om verder te gaan dan alleen het vertonen van populaire blockbusters. We streven ernaar om een evenwichtige mix van genres, stijlen en culturele perspectieven te presenteren, waardoor ons publiek wordt uitgedaagd om buiten hun comfortzone te treden en nieuwe horizonten te verkennen.
+                                                </p>
+                                                <p>
+                                                    Maar onze filmprogrammering gaat verder dan alleen het vertonen van films; het is een kans om gemeenschappen samen te brengen en gesprekken te stimuleren. Door het organiseren van speciale evenementen, inleidingen en discussies, creëren we een dynamische omgeving waarin het publiek wordt aangemoedigd om mee te denken en hun eigen perspectieven te delen.
+                                                </p>
+                                                <p>
+                                                    Achter elk samengesteld programma schuilt een team van toegewijde professionals die hun expertise en passie voor film delen. Van programmeurs tot technici, elk lid van ons team draagt bij aan het creëren van een naadloze en betekenisvolle kijkervaring voor ons publiek.
+                                                </p>
+                                                <p>
+                                                    Dus stap binnen in onze wereld van filmprogrammering en laat je verrassen door de rijkdom en diversiteit van het aanbod. Of je nu een doorgewinterde filmliefhebber bent of gewoon op zoek bent naar een avondje uit, wij bieden een programma dat voor elk wat wils heeft en dat je gegarandeerd een nieuwe kijk op cinema zal geven.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
                             </div>
                         </div>
                     </div>
 
                     <!-- Blog Card 4 -->
-                    <div class="col-md-6 col-lg-4">
-                        <div class="card mb-5">
+                    <div class="col-md-6 col-lg-4 my-3">
+                        <div class="card blogheight">
                             <img src="assets/student4/4.jpeg" class="card-img-top" alt="card3">
                             <div class="card-body text-center">
                                 <h5 class="card-title">Top 5 Films voor een Familie-uitje</h5>
-                                <p class="card-text pb-md-4"><small class="text-muted">Geplaatst op 21 maart 2024</small></p>
-                                <a href="#" class="btn btn-primary col">Lees Meer</a>
+                                <p class="card-text"><small class="text-muted">Geplaatst op 5 maart 2024</small></p>
+                                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal4">
+                                    Lees Meer
+                                </button>
+
+                                <!-- Modal 4 -->
+                                <div class="modal fade" id="modal4" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                                    <div class="modal-dialog modal-dialog-scrollable modal-lg">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h5 class="modal-title">Top 5 Films voor een Familie-uitje</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <p>
+                                                    Maak je klaar voor quality time met het hele gezin met onze selectie van de top 5 films voor een familie-uitje. Of je nu jong of oud bent, deze films beloven plezier en avontuur voor iedereen, met verhalen die de harten van jong en oud veroveren.
+                                                </p>
+                                                <p>
+                                                    Van betoverende animatiefilms tot hartverwarmende familiekomedies, deze selectie biedt voor elk wat wils. Stap binnen in een wereld van verbeelding en magie terwijl je samen lacht, huilt en geniet van onvergetelijke momenten met je dierbaren.
+                                                </p>
+                                                <p>
+                                                    Voor avontuurlijke zielen bieden films zoals "Finding Nemo" en "Toy Story" een spannende reis door kleurrijke werelden vol met memorabele personages en onvergetelijke momenten. Terwijl voor degenen die op zoek zijn naar een dosis humor en warmte, films zoals "Shrek" en "The Incredibles" garant staan voor lachsalvo's en hartverwarmende emoties.
+                                                </p>
+                                                <p>
+                                                    Maar het zijn niet alleen de verhalen die deze films zo speciaal maken; het is ook de boodschap van vriendschap, liefde en familie die resoneren met kijkers van alle leeftijden. Deze films bieden niet alleen entertainment, maar ook waardevolle lessen en herinneringen die een leven lang meegaan.
+                                                </p>
+                                                <p>
+                                                    Dus pak wat popcorn, nestel je op de bank en laat je meevoeren op een reis vol plezier en verwondering met deze top 5 films voor een familie-uitje. Of je nu samen lacht, huilt of gewoon geniet van elkaars gezelschap, deze films beloven een onvergetelijke ervaring voor het hele gezin.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
                             </div>
                         </div>
                     </div>
 
                     <!-- Blog Card 5 -->
-                    <div class="col-md-6 col-lg-4">
-                        <div class="card mb-5">
+                    <div class="col-md-6 col-lg-4 my-3">
+                        <div class="card blogheight">
                             <img src="assets/student4/5.jpeg" class="card-img-top" alt="card3">
                             <div class="card-body text-center">
                                 <h5 class="card-title">Filmrecensie: Het Verloren Meesterwerk</h5>
-                                <p class="card-text pb-md-4"><small class="text-muted">Geplaatst op 21 maart 2024</small></p>
-                                <a href="#" class="btn btn-primary col">Lees Meer</a>
+                                <p class="card-text"><small class="text-muted">Geplaatst op 21 februari 2024</small></p>
+                                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal5">
+                                    Lees Meer
+                                </button>
+
+                                <!-- Modal 5 -->
+                                <div class="modal fade" id="modal5" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                                    <div class="modal-dialog modal-dialog-scrollable modal-lg">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h5 class="modal-title">Filmrecensie: Het Verloren Meesterwerk</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <p>
+                                                    Bereid je voor op een reis terug in de tijd terwijl we een diepgaande blik werpen op "Het Verloren Meesterwerk", een film die lang vergeten leek maar nu opnieuw tot leven komt om het publiek te betoveren met zijn tijdloze charme en meeslepende verhaal.
+                                                </p>
+                                                <p>
+                                                    Deze lang verloren gewaande film, herontdekt in een stoffige archiefkast, blijkt een waar juweeltje te zijn dat lang wachtte om te worden ontdekt door een nieuwe generatie filmliefhebbers. Met zijn meeslepende verhaal, boeiende personages en prachtige cinematografie, is "Het Verloren Meesterwerk" een herinnering aan de tijdloze kracht van cinema.
+                                                </p>
+                                                <p>
+                                                    Het verhaal neemt ons mee op een reis door de verbeelding, naar een wereld van mysterie en avontuur diep verborgen in de vergeten hoeken van de geschiedenis. Met elke scène worden we ondergedompeld in een betoverende wereld vol met intrigerende personages en onverwachte wendingen.
+                                                </p>
+                                                <p>
+                                                    Maar het zijn niet alleen de verhaallijnen die deze film zo speciaal maken; het is ook de ongelooflijke prestatie van het acteertalent en de meesterlijke regie die elk moment tot leven brengen op het scherm. Van de hartverscheurende drama's tot de opwindende actiescènes, elke scène is doordrenkt met emotie en spanning.
+                                                </p>
+                                                <p>
+                                                    Als we "Het Verloren Meesterwerk" bekijken, kunnen we niet anders dan ons afvragen waarom deze film ooit in de vergetelheid is geraakt. Met zijn tijdloze thema's en universele boodschappen is dit een film die het verdient om opnieuw te worden ontdekt en gekoesterd door generaties kijkers.
+                                                </p>
+                                                <p>
+                                                    Dus neem een stap terug in de tijd en laat je betoveren door de magie van "Het Verloren Meesterwerk". Of je nu een doorgewinterde filmliefhebber bent of gewoon op zoek bent naar een meeslepende kijkervaring, deze film belooft je mee te nemen op een onvergetelijke reis door de wereld van cinema.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
 
                     <!-- Blog Card 6 -->
-                    <div class="col-md-6 col-lg-4">
-                        <div class="card mb-5">
+                    <div class="col-md-6 col-lg-4 my-3">
+                        <div class="card blogheight">
                             <img src="assets/student4/6.jpeg" class="card-img-top" alt="card3">
                             <div class="card-body text-center">
                                 <h5 class="card-title">Het Erfgoed van Cinema: Een Terugblik op de Gouden Eeuw van Film</h5>
-                                <p class="card-text"><small class="text-muted">Geplaatst op 21 maart 2024</small></p>
-                                <a href="#" class="btn btn-primary col">Lees Meer</a>
+                                <p class="card-text"><small class="text-muted">Geplaatst op 12 februari 2024</small></p>
+                                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal6">
+                                    Lees Meer
+                                </button>
+
+                                <!-- Modal 6 -->
+                                <div class="modal fade" id="modal6" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                                    <div class="modal-dialog modal-dialog-scrollable modal-lg">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h5 class="modal-title">Het Erfgoed van Cinema: Een Terugblik op de Gouden Eeuw van Film</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <p>
+                                                    Stap terug in de tijd en werp een nostalgische blik op het rijke erfgoed van cinema tijdens de Gouden Eeuw van Film. Een periode die wordt gekenmerkt door baanbrekende technologische innovaties, iconische filmsterren en tijdloze meesterwerken die de tand des tijds hebben doorstaan en de kunst van het filmmaken hebben gevormd zoals we die vandaag kennen.
+                                                </p>
+                                                <p>
+                                                    De Gouden Eeuw van Film, die grofweg plaatsvond van de jaren 1920 tot de jaren 1960, was een tijd van ongekende creativiteit en artistieke bloei in de filmindustrie. Het was een tijdperk waarin legendarische regisseurs zoals Alfred Hitchcock, Orson Welles en Billy Wilder hun stempel drukten op het medium en meesterwerken creëerden die tot op de dag van vandaag worden bewonderd en bestudeerd.
+                                                </p>
+                                                <p>
+                                                    Maar het waren niet alleen de regisseurs die deze periode zo bijzonder maakten; het waren ook de iconische filmsterren die schitterden op het grote scherm en een blijvende indruk achterlieten op het collectieve geheugen van het publiek. Van de charmante Humphrey Bogart tot de elegante Audrey Hepburn, deze sterren belichaamden de glamour en de mystiek van het oude Hollywood en inspireerden generaties kijkers met hun talent en charisma.
+                                                </p>
+                                                <p>
+                                                    Wat deze periode echt definieert, is echter de ongelooflijke verscheidenheid aan films die werden geproduceerd, van epische drama's tot romantische komedies, van spannende thrillers tot meeslepende musicals. Elk genre werd verkend en geperfectioneerd door visionaire filmmakers die hun stempel drukten op de geschiedenis van cinema en het medium naar nieuwe hoogten tilden.
+                                                </p>
+                                                <p>
+                                                    Terwijl we terugkijken op de Gouden Eeuw van Film, kunnen we niet anders dan ons verwonderen over de tijdloze schoonheid en het blijvende erfgoed dat deze periode heeft voortgebracht. Het was een tijd van dromen en verbeelding, van creativiteit en innovatie, en het heeft ons enkele van de meest geliefde en invloedrijke films aller tijden geschonken.
+                                                </p>
+                                                <p>
+                                                    Dus laat je meevoeren op een nostalgische reis door de tijd en herontdek de magie van de Gouden Eeuw van Film. Of je nu een liefhebber bent van klassieke cinema of gewoon op zoek bent naar een nieuwe waardering voor de kunst van het filmmaken, deze periode belooft je te betoveren en te inspireren met zijn tijdloze meesterwerken en onvergetelijke momenten.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
 
                     <!-- Blog Card 7 -->
-                    <div class="col-md-6 col-lg-4">
-                        <div class="card mb-5">
+                    <div class="col-md-6 col-lg-4 my-3">
+                        <div class="card blogheight">
                             <img src="assets/student4/7.jpeg" class="card-img-top" alt="card3">
                             <div class="card-body text-center">
                                 <h5 class="card-title">De Invloed van Technologie op de Filmindustrie</h5>
-                                <p class="card-text"><small class="text-muted">Geplaatst op 21 maart 2024</small></p>
-                                <a href="#" class="btn btn-primary col">Lees Meer</a>
+                                <p class="card-text"><small class="text-muted">Geplaatst op 18 januari 2024</small></p>
+                                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal7">
+                                    Lees Meer
+                                </button>
+
+                                <!-- Modal 7 -->
+                                <div class="modal fade" id="modal7" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                                    <div class="modal-dialog modal-dialog-scrollable modal-lg">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h5 class="modal-title">De Invloed van Technologie op de Filmindustrie</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <p>
+                                                    De filmindustrie heeft altijd voorop gelopen in het omarmen van technologische innovaties, en de invloed ervan is duidelijk zichtbaar in elk aspect van het filmmaken, van pre-productie tot distributie. In de loop der jaren hebben nieuwe technologieën de manier waarop films worden geproduceerd, gemaakt, gedistribueerd en bekeken drastisch veranderd, waardoor de industrie voortdurend evolueert en zich aanpast aan een steeds veranderend landschap.
+                                                </p>
+                                                <p>
+                                                    Een van de meest opvallende veranderingen die de technologie heeft teweeggebracht, is de overgang van analoge naar digitale filmproductie. Digitale cinematografie heeft filmmakers een ongekende flexibiliteit en creatieve vrijheid geboden, waardoor ze gemakkelijker kunnen experimenteren met visuele effecten, camerabewegingen en postproductieprocessen. Dit heeft geleid tot een golf van baanbrekende films die voorheen onmogelijk te realiseren waren.
+                                                </p>
+                                                <p>
+                                                    Daarnaast heeft de opkomst van computergegenereerde beelden (CGI) de grenzen van visuele verbeelding verlegd en filmmakers in staat gesteld om werelden te creëren die voorheen alleen in de wildste dromen mogelijk leken. Van epische sciencefictionavonturen tot realistische historische drama's, CGI heeft een revolutie teweeggebracht in de manier waarop verhalen worden verteld en ervaren op het grote scherm.
+                                                </p>
+                                                <p>
+                                                    Naast productie heeft technologie ook de distributie van films ingrijpend veranderd. Met de opkomst van streamingdiensten en video-on-demandplatforms hebben kijkers nu toegang tot een schijnbaar eindeloze bibliotheek van films en tv-shows, allemaal beschikbaar met slechts een paar tikken op een scherm. Dit heeft de traditionele bioscoopervaring veranderd en de manier waarop mensen films consumeren volledig getransformeerd.
+                                                </p>
+                                                <p>
+                                                    Ten slotte heeft technologie ook de manier veranderd waarop filmmakers en publiek met elkaar in contact komen en communiceren. Sociale media en online forums bieden filmmakers de mogelijkheid om direct in contact te komen met hun publiek, feedback te krijgen en zelfs samen te werken aan nieuwe projecten. Dit heeft een gevoel van gemeenschap gecreëerd binnen de filmgemeenschap en heeft bijgedragen aan een grotere diversiteit en inclusie binnen de industrie.
+                                                </p>
+                                                <p>
+                                                    Kortom, de invloed van technologie op de filmindustrie is niet te onderschatten. Van de manier waarop films worden geproduceerd en geconsumeerd tot de manier waarop ze worden ervaren en gewaardeerd, technologie blijft de grenzen verleggen en nieuwe mogelijkheden openen voor filmmakers en kijkers over de hele wereld.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
 
                     <!-- Blog Card 8 -->
-                    <div class="col-md-6 col-lg-4">
-                        <div class="card mb-5">
+                    <div class="col-md-6 col-lg-4 my-3">
+                        <div class="card blogheight">
                             <img src="assets/student4/8.jpeg" class="card-img-top" alt="card3">
                             <div class="card-body text-center">
                                 <h5 class="card-title">Filmcrew in Afrika aan het filmen</h5>
-                                <p class="card-text pb-lg-4"><small class="text-muted">Geplaatst op 21 maart 2024</small></p>
-                                <a href="#" class="btn btn-primary col">Lees Meer</a>
+                                <p class="card-text"><small class="text-muted">Geplaatst op 10 januari 2024</small></p>
+                                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal8">
+                                    Lees Meer
+                                </button>
+
+                                <!-- Modal 8 -->
+                                <div class="modal fade" id="modal8" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                                    <div class="modal-dialog modal-dialog-scrollable modal-lg">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h5 class="modal-title">Filmcrew in Afrika aan het filmen</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <p>
+                                                    In het hart van Afrika, onder een stralende zon en een eindeloze horizon, werkt een gepassioneerde filmcrew aan het vastleggen van de pracht en de mystiek van dit betoverende continent. Met camera's in de aanslag en creatieve geesten in overvloed, zijn ze vastbesloten om een verhaal te vertellen dat de ziel van Afrika vangt en de wereld betovert.
+                                                </p>
+                                                <p>
+                                                    Van de uitgestrekte savannes tot de dichte jungles, elke locatie dient als het perfecte decor voor hun cinematografische meesterwerk. Met elke opname streven ze ernaar om de natuurlijke schoonheid en de rijke cultuur van Afrika te vangen, en om het publiek mee te nemen op een onvergetelijke reis door dit fascinerende continent.
+                                                </p>
+                                                <p>
+                                                    Maar het filmen in Afrika brengt ook unieke uitdagingen met zich mee. Het grillige weer, de wilde dieren en de afgelegen locaties vormen slechts enkele van de obstakels waarmee de crew te maken krijgt. Toch weerhoudt dit hen er niet van om hun visie tot leven te brengen en een meeslepend verhaal te creëren dat de essentie van Afrika vastlegt.
+                                                </p>
+                                                <p>
+                                                    Achter de schermen werken een toegewijd team van professionals samen om alles soepel te laten verlopen. Van de regisseur die de visie leidt tot de productiecrew die alles in goede banen leidt, elk lid draagt bij aan het succes van het project en zet zich volledig in om een buitengewone filmervaring te creëren.
+                                                </p>
+                                                <p>
+                                                    Terwijl de zon ondergaat aan de Afrikaanse horizon en de laatste opnames worden gemaakt, is de filmcrew vervuld van een gevoel van voldoening. Ze hebben niet alleen een film gemaakt; ze hebben een reis gemaakt, een ervaring die hen voor altijd zal bijblijven en die ze hopen te delen met kijkers over de hele wereld.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
                             </div>
                         </div>
                     </div>
 
                     <!-- Blog Card 9 -->
-                    <div class="col-md-6 col-lg-4">
-                        <div class="card mb-5">
+                    <div class="col-md-6 col-lg-4 my-3">
+                        <div class="card blogheight">
                             <img src="assets/student4/9.jpeg" class="card-img-top" alt="card3">
                             <div class="card-body text-center">
                                 <h5 class="card-title">Film trivia: Wist je dat...?</h5>
-                                <p class="card-text pb-md-2 pb-lg-4"><small class="text-muted">Geplaatst op 21 maart 2024</small></p>
-                                <a href="#" class="btn btn-primary col">Lees Meer</a>
+                                <p class="card-text"><small class="text-muted">Geplaatst op 20 december 2023</small></p>
+                                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal9">
+                                    Lees Meer
+                                </button>
+
+                                <!-- Modal 9 -->
+                                <div class="modal fade" id="modal9" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                                    <div class="modal-dialog modal-dialog-scrollable modal-lg">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h5 class="modal-title">Film trivia: Wist je dat...?</h5>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <p>Wist je dat de beroemde "Wilhelm scream" een geluidseffect is dat sinds de jaren 1950 in talloze films is gebruikt? Het geluid van een man die schreeuwt, is een iconisch onderdeel geworden van de filmcultuur en wordt vaak gebruikt als een humoristische knipoog naar het publiek.</p>
+                                                <p>Wist je dat de film "Jurassic Park" uit 1993 baanbrekende visual effects introduceerde die de wereld van de cinema voorgoed veranderden? De baanbrekende computeranimatie bracht dinosaurussen tot leven op een manier die voorheen ongekend was en vestigde Steven Spielberg als een meester van visuele verhalen.</p>
+                                                <p>Wist je dat de legendarische regisseur Alfred Hitchcock bekend stond om zijn cameo-optredens in zijn eigen films? Hij maakte er een gewoonte van om ergens in elke film kort te verschijnen, wat een leuke verrassing was voor zijn fans en een uniek kenmerk van zijn oeuvre.</p>
+                                                <p>Wist je dat de film "The Shawshank Redemption" aanvankelijk geen commercieel succes was toen hij in 1994 werd uitgebracht, maar later uitgroeide tot een van de meest geliefde en gewaardeerde films aller tijden? Het verhaal van hoop en menselijke veerkracht heeft een blijvende indruk achtergelaten op generaties kijkers over de hele wereld.</p>
+                                                <p>Wist je dat de beroemde zin "Here's looking at you, kid" uit de film "Casablanca" uit 1942 spontaan werd bedacht door acteur Humphrey Bogart tijdens het filmen? De iconische uitspraak is sindsdien een van de meest memorabele citaten in de filmgeschiedenis geworden.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
+
 
         <!-- pagination -->
         <nav class="text-center">
@@ -228,7 +535,7 @@
                 <li class="nav-item"><a href="student1page2.html" class="nav-link px-2 ">Locaties</a></li>
                 <li class="nav-item"><a href="student2page1.html" class="nav-link px-2 ">Contact</a></li>
             </ul>
-            <p class="text-center "><a href="https://thomasmore.be">&copy; Thomas More </a>- Deze site is een bedacht idee van een cinema</p>
+            <p class="text-center "><a href="https://thomasmore.be">&copy; Thomas More </a>- Deze site is een bedacht idee van een cinema - Pagina gemaakt door Alex Hendrickx</p>
         </footer>
 
 
@@ -236,4 +543,5 @@
 
     </body>
     <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/student4page2.js"></script>
 </html>
