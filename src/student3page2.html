@@ -3,138 +3,253 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Coming Soon</title>
+        <title>Binnenkort</title>
         <meta name="author" content="Robbe Claes" />
         <link rel="stylesheet" href="css/style.css">
+        <link rel="icon" type="image/png" href="assets/Website-assets/favicon%20(1).ico">
 
     </head>
-    <body class="student3">
+    <body class="student3" style="background: rgb(164,42,54); background: linear-gradient(180deg, rgba(164,42,54,1) 10%, rgba(50,55,113,1) 100%);">
         <header>
-
-        </header>
-        <main>
-            <section
-                class="z-3 bg-dark text-white border-top border-bottom border-primary vh-100 d-flex align-items-center justify-content-center position-relative overflow-hidden">
-                <div class="text-center">
-                    <h1>Binnenkort bij ons in de cinema</h1>
+            <nav class="navbar navbar-expand-lg fixed-top">
+                <div class="container-fluid">
+                    <a class="navbar-brand d-flex align-items-center ps-4" href="index.html">
+                        <img src="assets/Website-assets/upscaled-4x-android-chrome-512x512.png" alt="" width="50" class="me-2">
+                        StarLight Cinemas
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link" href="student3page1.html">Programma</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" href="student3page2.html">Binnenkort</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="student2page2.html">Evenementen</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="student4page1.html">Over ons</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="student4page4.html">Blog</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="student1page1.html">FAQ</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="student1page2.html">Locaties</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="student2page1.html">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
-                <div class="arrow-down position-absolute" id="comingsoon">
-                    <a href="#comingsoon" class="text-white"><img src="assets/student3/arrow.png" class="img-fluid rotate-90"
-                                                                  alt="arrow"></a>
+            </nav>
+        </header>
+        <main class="py-5 overflow-hidden">
+
+            <section class="bg-dark pt-4 overflow-hidden">
+                <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                                aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                                aria-label="Slide 3"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+                                aria-label="Slide 4"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active vw-100">
+                            <picture class="d-block vw-100 img-film">
+                                <source media="(min-width: 768px)" srcset="assets/student3/ChroniclesOfTheEnchantedForest_Wide.png" class="d-block vw-100 img-film">
+                                <img src="assets/student3/ChroniclesOfTheEnchantedForest_slim.png" alt="IfItDoesntMatchAnyMedia" class="d-block vw-100 img-film">
+                            </picture>
+
+                            <div class="film-inleiding col-lg-4 col-sm-5 col-xs-6 border border-primary h-auto mt-2 me-5">
+                                <h2 class="titel-inleiding">Chronicles Of The Enchanted Forest</h2>
+                                <p>Embark on a magical journey through the Enchanted Forest in search of the elusive Moonstone.</p>
+                                <button class="btn btn-primary btn-sm">Details</button>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <picture class="d-block vw-100 img-film">
+                                <source media="(min-width: 768px)" srcset="assets/student3/AurorasAwakening_Wide.png" class="d-block vw-100 img-film">
+                                <img src="assets/student3/AurorasAwakening_slim.png" alt="IfItDoesntMatchAnyMedia" class="d-block vw-100 img-film">
+                            </picture>
+                            <div class="film-inleiding col-lg-4 col-sm-5 col-xs-6 border border-primary h-auto mt-2 me-5">
+                                <h2 class="titel-inleiding">Aurora's Awakening</h2>
+                                <p class="sm-screen">Witness the awakening of Aurora as she fulfills prophecies amidst celestial wonders and cosmic powers.</p>
+                                <button class="btn btn-primary btn-sm">Details</button>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <picture class="d-block vw-100 img-film">
+                                <source media="(min-width: 768px)" srcset="assets/student3/SirensOfTheDeep_Wide.png" class="d-block vw-100 img-film">
+                                <img src="assets/student3/SirensOfTheDeep_slim.png" alt="IfItDoesntMatchAnyMedia" class="d-block vw-100 img-film">
+                            </picture>
+                            <div class="film-inleiding col-lg-4 col-sm-5 col-xs-6 border-primary h-auto mt-2 me-5">
+                                <h2 class="titel-inleiding">Sirens Of The Deep</h2>
+                                <p class="sm-screen">Dive deep into the mysteries of Atlantis as a daring expedition uncovers ancient secrets.</p>
+                                <button class="btn btn-primary btn-sm">Details</button>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <picture class="d-block vw-100 img-film">
+                                <source media="(min-width: 768px)" srcset="assets/student3/PhantomShadows_Wide.png" class="d-block vw-100 img-film">
+                                <img src="assets/student3/PhantomShadows_slim.png" alt="IfItDoesntMatchAnyMedia" class="d-block vw-100 img-film">
+                            </picture>
+                            <div class="film-inleiding col-lg-4 col-sm-4 col-xs-6 border border-primary h-auto mt-2 me-5">
+                                <h2 class="titel-inleiding">Phantom Shadows</h2>
+                                <p class="sm-screen">Explore the haunting echoes from the underworld as shadows reveal long-forgotten secrets and hidden truths.</p>
+                                <button class="btn btn-primary btn-sm">Details</button>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
                 </div>
             </section>
-            <article>
-                <div class="px-5">
-                    <div class="py-3 half-screen overflow-hidden">
-                        <div class="container-fluid h-100">
-                            <div class="row h-100 align-items-center">
-                                <div class="col-7 p-0">
-                                    <img src="assets/student3/Whispers.png" class="position-relative border border-white rounded-start-3"
-                                         alt="">
-                                </div>
-                                <div class="col-5 d-lg-block">
-                                    <h3 class="film-titel text-primary">Title</h3>
-                                    <p><span class="text-primary">Release datum</span> 3 april 2024</p>
-                                    <p><span class="text-primary">Van</span> Stef Pauwels</p>
-                                    <p><span class="text-primary">Beschrijving</span><br>Lorem ipsum dolor sit amet, consectetur adipisicing
-                                        elit. Aliquid animi doloremque,
-                                        ex facilis id inventore itaque labore odit qui quidem repellendus sed sit soluta vero vitae. Est
-                                        quos
-                                        rem veniam!</p>
-                                    <button type="button" class="btn btn-primary">Bekijk trailer</button>
-                                </div>
-                            </div>
-                        </div>
+            <section class="w-100 text-white border-top border-bottom border-white background-binnenkort my-4">
+                <div class="row text-center mx-auto">
+                    <div class="mb-3 pt-4 pb-2">
+                        <h2>Binnenkort bij ons in de cinema</h2>
                     </div>
-                    <div class="py-3 overflow-hidden half-screen">
-                        <div class="container-fluid h-100">
-                            <div class="row h-100 align-items-center">
-                                <div class="col-5 text-right">
-                                    <h3 class="film-titel text-primary">Title</h3>
-                                    <p><span class="text-primary">Release datum</span> 3 april 2024</p>
-                                    <p><span class="text-primary">Van</span> Stef Pauwels</p>
-                                    <p><span class="text-primary">Beschrijving</span><br>Lorem ipsum dolor sit amet, consectetur adipisicing
-                                        elit. Aliquid animi doloremque,
-                                        ex facilis id inventore itaque labore odit qui quidem repellendus sed sit soluta vero vitae. Est
-                                        quos
-                                        rem veniam!</p>
-                                    <button type="button" class="btn btn-primary">Bekijk trailer</button>
-                                </div>
-                                <div class="col-7 p-0">
-                                    <img src="assets/student3/Crimson.png" class="position-relative border border-white rounded-end-3"
-                                         alt="">
-                                </div>
-                            </div>
+                </div>
+            </section>
+            <section class="film text-white my-5">
+                <div class="container">
+                    <div class="mx-5 row flex-md-row justify-content-md-between">
+                        <div class="col-md-4">
+                            <img src="assets/student3/Echoes_main.png" alt="comingsoon" style="width: 100%; height: auto;"
+                                 class="border border-white">
                         </div>
-                    </div>
-                    <div class="py-3 overflow-hidden half-screen">
-                        <div class="container-fluid h-100">
-                            <div class="row h-100 align-items-center">
-                                <div class="col-7 p-0">
-                                    <img src="assets/student3/Whispers.png" class="position-relative border border-white rounded-start-3"
-                                         alt="">
-                                </div>
-                                <div class="col-5">
-                                    <h3 class="film-titel text-primary">Title</h3>
-                                    <p><span class="text-primary">Release datum</span> 3 april 2024</p>
-                                    <p><span class="text-primary">Van</span> Stef Pauwels</p>
-                                    <p><span class="text-primary">Beschrijving</span><br>Lorem ipsum dolor sit amet, consectetur adipisicing
-                                        elit. Aliquid animi doloremque,
-                                        ex facilis id inventore itaque labore odit qui quidem repellendus sed sit soluta vero vitae. Est
-                                        quos
-                                        rem veniam!</p>
-                                    <button type="button" class="btn btn-primary">Bekijk trailer</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="py-3 overflow-hidden half-screen">
-                        <div class="container-fluid h-100">
-                            <div class="row h-100 align-items-center">
-                                <div class="col-5 text-right">
-                                    <h3 class="film-titel text-primary">Title</h3>
-                                    <p><span class="text-primary">Release datum</span> 3 april 2024</p>
-                                    <p><span class="text-primary">Van</span> Stef Pauwels</p>
-                                    <p><span class="text-primary">Beschrijving</span><br>Lorem ipsum dolor sit amet, consectetur adipisicing
-                                        elit. Aliquid animi doloremque,
-                                        ex facilis id inventore itaque labore odit qui quidem repellendus sed sit soluta vero vitae. Est
-                                        quos
-                                        rem veniam!</p>
-                                    <button type="button" class="btn btn-primary">Bekijk trailer</button>
-                                </div>
-                                <div class="col-7 p-0 ">
-                                    <img src="assets/student3/Whispers.png" class="position-relative border border-white rounded-end-3"
-                                         alt="">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="py-3 overflow-hidden half-screen">
-                        <div class="container-fluid h-100">
-                            <div class="row h-100 align-items-center">
-                                <div class="col-7 p-0 ">
-                                    <img src="assets/student3/Whispers.png" class="position-relative border border-white rounded-start-3"
-                                         alt="">
-                                </div>
-                                <div class="col-5">
-                                    <h3 class="film-titel text-primary">Title</h3>
-                                    <p><span class="text-primary">Release datum</span> 3 april 2024</p>
-                                    <p><span class="text-primary">Van</span> Stef Pauwels</p>
-                                    <p><span class="text-primary">Beschrijving</span><br>Lorem ipsum dolor sit amet, consectetur adipisicing
-                                        elit. Aliquid animi doloremque,
-                                        ex facilis id inventore itaque labore odit qui quidem repellendus sed sit soluta vero vitae. Est
-                                        quos
-                                        rem veniam!</p>
-                                    <button type="button" class="btn btn-primary">Bekijk trailer</button>
-                                </div>
+                        <div class="col-md-8 border-start border-white row flex-column justify-content-center mt-3">
+                            <div>
+                                <h3 class="text-info">Echoes of Eternity</h3>
+                                <p><span class="text-info">Release datum</span> 3 april 2024</p>
+                                <p><span class="text-info">Van</span> Robbe Claes</p>
+                                <p><span class="text-info">Beschrijving</span><br> A detective delves into a series of
+                                    mysterious disappearances in a small town, uncovering dark secrets and uncovering a
+                                    sinister plot that transcends time itself.</p>
+                                <button type="button" class="btn btn-primary border-white">Bekijk trailer</button>
                             </div>
                         </div>
                     </div>
                 </div>
-
-            </article>
+            </section>
+            <section class="film text-white my-5">
+                <div class="container">
+                    <div class="mx-5 row flex-md-row justify-content-md-between">
+                        <div class="col-md-4">
+                            <img src="assets/student3/guardians_main.png" alt="comingsoon" style="width: 100%; height: auto;"
+                                 class="border border-white">
+                        </div>
+                        <div class="col-md-8 border-start border-white row flex-column justify-content-center mt-3">
+                            <div>
+                                <h3 class="text-info">Chronicles of the Celestial Guardians</h3>
+                                <p><span class="text-info">Release datum</span> 17 april 2024</p>
+                                <p><span class="text-info">Van</span> Alex Hendrickx</p>
+                                <p><span class="text-info">Beschrijving</span><br>Chronicles of the Celestial Guardians
+                                    follows a diverse group of heroes as they unite against darkness, wielding ancient
+                                    powers to protect their realm from imminent peril and preserve cosmic balance.</p>
+                                <button type="button" class="btn btn-primary border-white">Bekijk trailer</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="film text-white my-5">
+                <div class="container">
+                    <div class="mx-5 row flex-md-row justify-content-md-between">
+                        <div class="col-md-4">
+                            <img src="assets/student3/masquarade_main.png" alt="comingsoon" style="width: 100%; height: auto;"
+                                 class="border border-white">
+                        </div>
+                        <div class="col-md-8 border-start border-white row flex-column justify-content-center mt-3">
+                            <div>
+                                <h3 class="text-info">Midnight Masquarade</h3>
+                                <p><span class="text-info">Release datum</span> 5 mei 2024</p>
+                                <p><span class="text-info">Van</span> Maxim Balaban</p>
+                                <p><span class="text-info">Beschrijving</span><br>Midnight Masquerade whisks viewers into a world of
+                                    intrigue and romance as secrets unravel at a lavish masquerade ball, where love and deception dance
+                                    under the cloak of night.</p>
+                                <button type="button" class="btn btn-primary border-white">Bekijk trailer</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="film text-white my-5">
+                <div class="container">
+                    <div class="mx-5 row flex-md-row justify-content-md-between">
+                        <div class="col-md-4">
+                            <img src="assets/student3/neon_main.png" alt="comingsoon" style="width: 100%; height: auto;"
+                                 class="border border-white">
+                        </div>
+                        <div class="col-md-8 border-start border-white row flex-column justify-content-center mt-3">
+                            <div>
+                                <h3 class="text-info">Neon Night</h3>
+                                <p><span class="text-info">Release datum</span> 6 mei 2024</p>
+                                <p><span class="text-info">Van</span> Thibeau Aerts</p>
+                                <p><span class="text-info">Beschrijving</span><br>Neon Night revs up the excitement
+                                    with high-speed thrills and pulse-pounding action as rival racers clash under the
+                                    neon glow of urban circuits in a quest for victory and redemption.</p>
+                                <button type="button" class="btn btn-primary border-white">Bekijk trailer</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="film text-white my-5">
+                <div class="container">
+                    <div class="mx-5 row flex-md-row justify-content-md-between">
+                        <div class="col-md-4">
+                            <img src="assets/student3/Whispers_main.png" alt="comingsoon" style="width: 100%; height: auto;"
+                                 class="border border-white">
+                        </div>
+                        <div class="col-md-8 border-start border-white row flex-column justify-content-center mt-3">
+                            <div>
+                                <h3 class="text-info">Whispers of the Wind</h3>
+                                <p><span class="text-info">Release datum</span> 15 juni 2024</p>
+                                <p><span class="text-info">Van</span> Stef Pauwels</p>
+                                <p><span class="text-info">Beschrijving</span><br>Whispers in the Wind paints a tale of love's
+                                    delicate dance, where fleeting moments and gentle whispers ignite a passionate romance amidst
+                                    the whispers of the wind.</p>
+                                <button type="button" class="btn btn-primary border-white">Bekijk trailer</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <footer class="footerindex pb-3 pt-5 my-3 z-10 position-absolute start-50 translate-middle-x">
+                <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+                    <li class="nav-item"><a href="student3page1.html" class="nav-link px-2 ">Programma</a></li>
+                    <li class="nav-item"><a href="student3page2.html" class="nav-link px-2 ">Binnenkort</a></li>
+                    <li class="nav-item"><a href="student2page2.html" class="nav-link px-2 ">Evenementen</a></li>
+                    <li class="nav-item"><a href="student4page1.html" class="nav-link px-2 ">Over Ons</a></li>
+                    <li class="nav-item"><a href="student1page1.html" class="nav-link px-2 ">Blog</a></li>
+                    <li class="nav-item"><a href="student1page2.html" class="nav-link px-2 ">Locaties</a></li>
+                    <li class="nav-item"><a href="student2page1.html" class="nav-link px-2 ">Contact</a></li>
+                </ul>
+                <p class="text-center "><a href="https://thomasmore.be">&copy; Thomas More </a>- Deze site is een bedacht idee van een cinema - Deze pagina is gemaakt door Robbe Claes</p>
+            </footer>
         </main>
+
         <script src="js/bootstrap.bundle.min.js"></script>
     </body>
-    <script src="js/bootstrap.bundle.min.js"></script>
 </html>
+
