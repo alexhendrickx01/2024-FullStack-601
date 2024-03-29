@@ -1,16 +1,19 @@
 .student3 {
   // unique code for student 3
   // Name student 3: Robbe Claes
-    background: rgb(164,42,54);
-    background: linear-gradient(180deg, rgba(164,42,54,1) 10%, rgba(50,55,113,1) 100%);
-
+  .background-binnenkort {
+    background-color: $rood;
+  }
+  .light-grey {
+    color: #6c757d;
+  }
   .carousel-item {
     position: relative;
   }
 
   .film-inleiding {
     position: absolute;
-    top: 30px;
+    top: 15%;
     left: 15%;
     background-color: rgba(0, 0, 0, .5);
     color: white;
@@ -73,5 +76,13 @@
   .half-screen img {
     width: 100%;
     height: auto;
+  }
+  @media (max-width: 700px) {
+    .d-md-block {
+      display: none !important;
+    }
+    .d-md-none {
+      display: block !important;
+    }
   }
 }
