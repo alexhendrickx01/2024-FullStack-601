@@ -104,3 +104,132 @@ const postEmail = (email) => {
 
 
 
+
+
+
+
+// Get Blogs
+
+const url = "https://full-stack-api-601.vercel.app/blog";
+let currentPage = 1;
+let blogsPerPage = 4;
+let totalPages = 1;
+
+function getBlogs() {
+    fetch(url)
+        .then((response) => response.json())
+        .then((data) => {
+            setupPagination(data.blogs);
+            displayBlogs(data.blogs);
+        })
+        .catch((error) => console.log(error));
+}
+
+function displayBlogs(blogs) {
+    let screenWidth = window.innerWidth;
+    if (screenWidth >= 992) {
+        blogsPerPage = 9;
+    } else if (screenWidth >= 768) {
+        blogsPerPage = 8;
+    } else {
+        blogsPerPage = 4;
+    }
+
+    const start = (currentPage - 1) * blogsPerPage;
+    const end = start + blogsPerPage;
+    const blogsToDisplay = blogs.slice(start, end);
+
+    let cards = "";
+    blogsToDisplay.forEach((blogObj) => {
+        const blogKey = Object.keys(blogObj)[0];
+        const blog = blogObj[blogKey];
+        cards += `
+            <div class="col-md-6 col-lg-4 my-3">
+                <div class="card blogheight-md blogheight-lg blogheight-xl">
+                    <img src="${blog.Afbeelding}" class="card-img-top" alt="card2">
+                    <div class="card-body text-center row flex-column justify-content-between">
+                        <div>
+                            <h5 class="card-title align-self-start">${blog.Titel}</h5>
+                            <p class="card-text align-self-end"><small class="text-muted">${blog.Datum}</small></p>
+                        </div>
+                        <div>
+                            <button type="button" class="btn btn-primary align-self-end" data-bs-toggle="modal" data-bs-target="#modal2">
+                                Lees Meer
+                            </button>
+                        </div>
+                        <div class="modal fade" id="modal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-scrollable modal-lg">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h5 class="modal-title">${blog.Titel}</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <p>
+                                            Als de schermen verlicht worden en het publiek ademloos in hun stoelen zit, is het de visie van de regisseur die de kracht heeft om werelden tot leven te brengen en emoties te ontsteken. Met onze nieuwste blockbuster die de harten van kijkers verovert, hebben we het genoegen gehad om in gesprek te gaan met de meester achter de lens, de architect van ons epische avontuur.
+                                        </p>
+                                        <!-- Rest of the content... -->
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        `;
+    });
+    document.getElementById("blogs").innerHTML = cards;
+}
+
+function setupPagination(blogs) {
+    totalPages = Math.ceil(blogs.length / blogsPerPage);
+
+    const pagination = document.getElementById("pagination");
+    pagination.innerHTML = `
+        <li class="page-item ${currentPage === 1 ? 'disabled' : ''}" id="prev-page">
+            <a class="page-link" href="#" onclick="changePage(event, 'prev')">Previous</a>
+        </li>
+    `;
+
+    for (let i = 1; i <= totalPages; i++) {
+        pagination.innerHTML += `
+            <li class="page-item ${i === currentPage ? 'active' : ''}">
+                <a class="page-link" href="#" onclick="changePage(event, ${i})">${i}</a>
+            </li>
+        `;
+    }
+
+    pagination.innerHTML += `
+        <li class="page-item ${currentPage === totalPages ? 'disabled' : ''}" id="next-page">
+            <a class="page-link" href="#" onclick="changePage(event, 'next')">Next</a>
+        </li>
+    `;
+}
+
+function changePage(event, directionOrPage) {
+    event.preventDefault();
+
+    if (typeof directionOrPage === 'number') {
+        currentPage = directionOrPage;
+    } else {
+        if (directionOrPage === 'next' && currentPage < totalPages) {
+            currentPage++;
+        } else if (directionOrPage === 'prev' && currentPage > 1) {
+            currentPage--;
+        }
+    }
+    getBlogs();
+}
+
+window.addEventListener('resize', () => {
+    getBlogs();
+});
+
+getBlogs();
+
+
+
+
+
+
+
