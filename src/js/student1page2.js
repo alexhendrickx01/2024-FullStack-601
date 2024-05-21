@@ -57,21 +57,71 @@ fetch(endpointLocations)
                                 </div>
                             </div>
                             <div class="text-center">
-                                <a href="student3page1.html" class="btn btn-secondary mt-4">Tickets bestellen</a>
+                                <button class="btn btn-secondary mt-4 knop" data-link="tickets-${loctie.Naam}">Tickets bestellen</button>
                             </div>
                             <div class="d-flex justify-content-center mt-3">
-
-                                <a href="https://www.instagram.com/${loctie.Naam}" target="_blank" class="instagram-link me-3">
-                                    <i class="fab fa-instagram social-icon"></i>
-                                </a>
-
-                                <a href="https://www.facebook.com/${loctie.Naam}" target="_blank" class="facebook-link">
-                                    <i class="fab fa-facebook social-icon"></i>
-                                </a>
+                                <button class="instagram-link me-3 social-icon" data-link="instagram-${loctie.Naam}">
+                                    <i class="fab fa-instagram"></i>
+                                </button>
+                                <button class="facebook-link social-icon" data-link="facebook-${loctie.Naam}">
+                                    <i class="fab fa-facebook"></i>
+                                </button>
                             </div>
                         </div>
                     </div>
                 </div>`
         })
         locations.innerHTML = html;
+
+        // Event listener toevoegen aan elke knop binnen de locaties
+        document.querySelectorAll('.knop, .instagram-link, .facebook-link').forEach(item => {
+            item.addEventListener('click', event => {
+                let geklikteLink = event.currentTarget.getAttribute('data-link');
+                let datum = getCurrentDateTime();
+                console.log("verstuur");
+
+                // Verstuur gegevens via de API
+                fetch('https://full-stack-api-601.vercel.app/geklikteKnoppen', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        knopNaam: geklikteLink,
+                        datum: datum.date,
+                        tijd: datum.time
+                    })
+                })
+                    .then(response => response.json())
+                    .then(data => {
+                        console.log(data); //als controle de response in de console printen
+
+                        // uit de response de juiste link halen
+                        if (geklikteLink.startsWith('tickets-')) {
+                            // Als het een tickets-link is
+                            window.location.href = '/student3page1.html';
+                        } else if (geklikteLink.startsWith('instagram-')) {
+                            // Als het een Instagram-link is
+                            window.location.href = 'https://www.instagram.com/' + geklikteLink.substring(10);
+                        } else if (geklikteLink.startsWith('facebook-')) {
+                            // Als het een Facebook-link is
+                            window.location.href = 'https://www.facebook.com/' + geklikteLink.substring(9);
+                        }
+                    })
+                    .catch(error => {
+                        console.error('Fout bij het versturen van gegevens:', error); // error laten zien in de console
+                    });
+            });
+        });
     })
+    .catch(error => {
+        console.error('Gegevens niet gevonden: ', error);
+    })
+
+//functie om datum en tijd op te vragen
+function getCurrentDateTime() {
+    let now = new Date();
+    let date = now.toISOString().slice(0, 10);
+    let time = now.toLocaleTimeString();
+    return { date: date, time: time };
+}
