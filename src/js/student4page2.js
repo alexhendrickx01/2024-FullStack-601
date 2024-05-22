@@ -108,24 +108,12 @@ const postEmail = (email) => {
 
 
 
-// Get Blogs
-
 const url = "https://full-stack-api-601.vercel.app/blog";
 let currentPage = 1;
 let blogsPerPage = 4;
 let totalPages = 1;
 
-function getBlogs() {
-    fetch(url)
-        .then((response) => response.json())
-        .then((data) => {
-            setupPagination(data.blogs);
-            displayBlogs(data.blogs);
-        })
-        .catch((error) => console.log(error));
-}
-
-function displayBlogs(blogs) {
+function setBlogsPerPage() {
     let screenWidth = window.innerWidth;
     if (screenWidth >= 992) {
         blogsPerPage = 9;
@@ -134,7 +122,20 @@ function displayBlogs(blogs) {
     } else {
         blogsPerPage = 4;
     }
+}
 
+function getBlogs() {
+    fetch(url)
+        .then((response) => response.json())
+        .then((data) => {
+            setBlogsPerPage();
+            setupPagination(data.blogs);
+            displayBlogs(data.blogs);
+        })
+        .catch((error) => console.log(error));
+}
+
+function displayBlogs(blogs) {
     const start = (currentPage - 1) * blogsPerPage;
     const end = start + blogsPerPage;
     const blogsToDisplay = blogs.slice(start, end);
@@ -166,7 +167,7 @@ function displayBlogs(blogs) {
                                     </div>
                                     <div class="modal-body">
                                         <p>
-                                            Als de schermen verlicht worden en het publiek ademloos in hun stoelen zit, is het de visie van de regisseur die de kracht heeft om werelden tot leven te brengen en emoties te ontsteken. Met onze nieuwste blockbuster die de harten van kijkers verovert, hebben we het genoegen gehad om in gesprek te gaan met de meester achter de lens, de architect van ons epische avontuur.
+                                            ${blog.Inhoud}
                                         </p>
                                         <img src="${blog.Afbeelding}" class="card-img-top" alt="card2">
                                     </div>
@@ -185,11 +186,15 @@ function setupPagination(blogs) {
     totalPages = Math.ceil(blogs.length / blogsPerPage);
 
     const pagination = document.getElementById("pagination");
-    pagination.innerHTML = `
-        <li class="page-item ${currentPage === 1 ? 'disabled' : ''}" id="prev-page">
-            <a class="page-link" href="#" onclick="changePage(event, 'prev')">&lt;</a>
-        </li>
-    `;
+    pagination.innerHTML = '';
+
+    if (currentPage > 1) {
+        pagination.innerHTML += `
+            <li class="page-item" id="prev-page">
+                <a class="page-link" href="#" onclick="changePage(event, 'prev')">&lt;</a>
+            </li>
+        `;
+    }
 
     for (let i = 1; i <= totalPages; i++) {
         pagination.innerHTML += `
@@ -199,11 +204,13 @@ function setupPagination(blogs) {
         `;
     }
 
-    pagination.innerHTML += `
-        <li class="page-item ${currentPage === totalPages ? 'disabled' : ''}" id="next-page">
-            <a class="page-link" href="#" onclick="changePage(event, 'next')">&gt;</a>
-        </li>
-    `;
+    if (currentPage < totalPages) {
+        pagination.innerHTML += `
+            <li class="page-item" id="next-page">
+                <a class="page-link" href="#" onclick="changePage(event, 'next')">&gt;</a>
+            </li>
+        `;
+    }
 }
 
 function changePage(event, directionOrPage) {
@@ -226,10 +233,3 @@ window.addEventListener('resize', () => {
 });
 
 getBlogs();
-
-
-
-
-
-
-
