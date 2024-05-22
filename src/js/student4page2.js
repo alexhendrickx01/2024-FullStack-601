@@ -106,7 +106,7 @@ const postEmail = (email) => {
 
 
 
-
+// get Blogs
 
 const url = "https://full-stack-api-601.vercel.app/blog";
 let currentPage = 1;
@@ -154,12 +154,26 @@ function displayBlogs(blogs) {
                             <p class="card-text align-self-end"><small class="text-muted">${blog.Datum}</small></p>
                         </div>
                         <div>
-                            <button type="button" class="btn btn-primary">
+                            <button type="button" class="btn btn-primary align-self-end" data-bs-toggle="modal" data-bs-target="#modal2">
                                 Lees Meer
                             </button>
                         </div>
-                        
-                        
+                        <div class="modal fade" id="modal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-scrollable modal-lg">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h5 class="modal-title">${blog.Titel}</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <p>
+                                            ${blog.Inhoud}
+                                        </p>
+                                        <img src="${blog.Afbeelding}" class="card-img-top" alt="card2">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -171,32 +185,34 @@ function displayBlogs(blogs) {
 function setupPagination(blogs) {
     totalPages = Math.ceil(blogs.length / blogsPerPage);
 
-    const pagination = document.getElementById("pagination");
-    pagination.innerHTML = '';
+    const paginationElements = document.querySelectorAll(".pagination");
+    paginationElements.forEach(pagination => {
+        pagination.innerHTML = '';
 
-    if (currentPage > 1) {
-        pagination.innerHTML += `
-            <li class="page-item" id="prev-page">
-                <a class="page-link" href="#" onclick="changePage(event, 'prev')">&lt;</a>
-            </li>
-        `;
-    }
+        if (currentPage > 1) {
+            pagination.innerHTML += `
+                <li class="page-item" id="prev-page">
+                    <a class="page-link" href="#" onclick="changePage(event, 'prev')">&lt;</a>
+                </li>
+            `;
+        }
 
-    for (let i = 1; i <= totalPages; i++) {
-        pagination.innerHTML += `
-            <li class="page-item ${i === currentPage ? 'active' : ''}">
-                <a class="page-link" href="#" onclick="changePage(event, ${i})">${i}</a>
-            </li>
-        `;
-    }
+        for (let i = 1; i <= totalPages; i++) {
+            pagination.innerHTML += `
+                <li class="page-item ${i === currentPage ? 'active' : ''}">
+                    <a class="page-link" href="#" onclick="changePage(event, ${i})">${i}</a>
+                </li>
+            `;
+        }
 
-    if (currentPage < totalPages) {
-        pagination.innerHTML += `
-            <li class="page-item" id="next-page">
-                <a class="page-link" href="#" onclick="changePage(event, 'next')">&gt;</a>
-            </li>
-        `;
-    }
+        if (currentPage < totalPages) {
+            pagination.innerHTML += `
+                <li class="page-item" id="next-page">
+                    <a class="page-link" href="#" onclick="changePage(event, 'next')">&gt;</a>
+                </li>
+            `;
+        }
+    });
 }
 
 function changePage(event, directionOrPage) {
