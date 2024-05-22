@@ -154,7 +154,7 @@ function displayBlogs(blogs) {
                             <p class="card-text align-self-end"><small class="text-muted">${blog.Datum}</small></p>
                         </div>
                         <div>
-                            <button type="button" class="btn btn-primary align-self-end">
+                            <button type="button" class="btn btn-primary">
                                 Lees Meer
                             </button>
                         </div>
