@@ -168,7 +168,7 @@ function displayBlogs(blogs) {
                                         <p>
                                             Als de schermen verlicht worden en het publiek ademloos in hun stoelen zit, is het de visie van de regisseur die de kracht heeft om werelden tot leven te brengen en emoties te ontsteken. Met onze nieuwste blockbuster die de harten van kijkers verovert, hebben we het genoegen gehad om in gesprek te gaan met de meester achter de lens, de architect van ons epische avontuur.
                                         </p>
-                                        <!-- Rest of the content... -->
+                                        <img src="${blog.Afbeelding}" class="card-img-top" alt="card2">
                                     </div>
                                 </div>
                             </div>
@@ -187,7 +187,7 @@ function setupPagination(blogs) {
     const pagination = document.getElementById("pagination");
     pagination.innerHTML = `
         <li class="page-item ${currentPage === 1 ? 'disabled' : ''}" id="prev-page">
-            <a class="page-link" href="#" onclick="changePage(event, 'prev')">Previous</a>
+            <a class="page-link" href="#" onclick="changePage(event, 'prev')">&lt;</a>
         </li>
     `;
 
@@ -201,7 +201,7 @@ function setupPagination(blogs) {
 
     pagination.innerHTML += `
         <li class="page-item ${currentPage === totalPages ? 'disabled' : ''}" id="next-page">
-            <a class="page-link" href="#" onclick="changePage(event, 'next')">Next</a>
+            <a class="page-link" href="#" onclick="changePage(event, 'next')">&gt;</a>
         </li>
     `;
 }
