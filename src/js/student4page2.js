@@ -154,26 +154,12 @@ function displayBlogs(blogs) {
                             <p class="card-text align-self-end"><small class="text-muted">${blog.Datum}</small></p>
                         </div>
                         <div>
-                            <button type="button" class="btn btn-primary align-self-end" data-bs-toggle="modal" data-bs-target="#modal2">
+                            <button type="button" class="btn btn-primary">
                                 Lees Meer
                             </button>
                         </div>
-                        <div class="modal fade" id="modal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-                            <div class="modal-dialog modal-dialog-scrollable modal-lg">
-                                <div class="modal-content">
-                                    <div class="modal-header">
-                                        <h5 class="modal-title">${blog.Titel}</h5>
-                                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-                                    </div>
-                                    <div class="modal-body">
-                                        <p>
-                                            ${blog.Inhoud}
-                                        </p>
-                                        <img src="${blog.Afbeelding}" class="card-img-top" alt="card2">
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+                        
+                        
                     </div>
                 </div>
             </div>
