@@ -1,5 +1,3 @@
-// Author:
-// Example starter JavaScript for disabling form submissions if there are invalid fields
 (() => {
     'use strict'
 
@@ -18,32 +16,6 @@
         }, false)
     })
 })()
-
-
-
-// Post emails
-
-
-// const url = 'https://full-stack-api-601.vercel.app/postEmail';
-// const url = 'https://www.httpbin.org/status/403';
-// const url = 'https://www.httpbin.org/status/200';
-//
-// fetch(url)
-//     .then((response) => {
-//         if (!response.ok) {
-//             if (response.status === 403) throw Error(`You don't have access to this file`);
-//             if (response.status === 404) throw Error('The requested file was not found');
-//             // add some other status codes ...
-//             throw Error('Something went wrong with your request');
-//         }
-//         return response.text();  //we only get here if there is no error
-//     })
-//     .then((res) => {
-//         console.log(res);
-//     })
-//     .catch((error) => console.error(error.message));
-
-
 
 let submitButton = document.getElementById("send");
 let isSending = false;
@@ -68,9 +40,11 @@ submitButton.addEventListener("click", function sendEmail(event) {
 
     postEmail(email)
         .then(() => {
-
             emailInput.value = "";
             isSending = false;
+
+            // Haal de laatste ingediende e-mail op
+            getEmail();
         })
         .catch((error) => {
             console.error('Er is een fout opgetreden bij het verzenden van de e-mail:', error);
@@ -102,11 +76,49 @@ const postEmail = (email) => {
         });
 };
 
+// URL voor het ophalen van de laatste e-mail
+const url1 = "https://full-stack-api-601.vercel.app/getEmail";
+
+function getEmail() {
+    fetch(url1)
+        .then((response) => {
+            if (!response.ok) {
+                throw new Error('Network response was not ok');
+            }
+            return response.json();
+        })
+        .then((data) => {
+            const latestEmail = data.emails[data.emails.length - 1];
+            let card = "";
+            if (latestEmail) {
+                card = `
+                        <h2>Je hebt succesvol gesubscribed aan onze blog!</h2>
+                        <p>${latestEmail.Email}</p>
+                        `;
+            } else {
+                card = "<p>Geen e-mails gevonden</p>";
+            }
+            document.getElementById("users").innerHTML = card;
+
+            // Toon de modal na het bijwerken van de inhoud
+            const successModal = new bootstrap.Modal(document.getElementById('successModal'));
+            successModal.show();
+        })
+        .catch((error) => console.error('Er is een fout opgetreden bij het ophalen van de e-mail:', error));
+}
 
 
 
 
 
+
+
+
+
+
+
+
+// get Blogs
 
 const url = "https://full-stack-api-601.vercel.app/blog";
 let currentPage = 1;
@@ -154,12 +166,26 @@ function displayBlogs(blogs) {
                             <p class="card-text align-self-end"><small class="text-muted">${blog.Datum}</small></p>
                         </div>
                         <div>
-                            <button type="button" class="btn btn-primary">
+                            <button type="button" class="btn btn-primary align-self-end" data-bs-toggle="modal" data-bs-target="#modal2">
                                 Lees Meer
                             </button>
                         </div>
-                        
-                        
+                        <div class="modal fade" id="modal2" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-scrollable modal-lg">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h5 class="modal-title">${blog.Titel}</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <p>
+                                            ${blog.Inhoud}
+                                        </p>
+                                        <img src="${blog.Afbeelding}" class="card-img-top" alt="card2">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -171,32 +197,34 @@ function displayBlogs(blogs) {
 function setupPagination(blogs) {
     totalPages = Math.ceil(blogs.length / blogsPerPage);
 
-    const pagination = document.getElementById("pagination");
-    pagination.innerHTML = '';
+    const paginationElements = document.querySelectorAll(".pagination");
+    paginationElements.forEach(pagination => {
+        pagination.innerHTML = '';
 
-    if (currentPage > 1) {
-        pagination.innerHTML += `
-            <li class="page-item" id="prev-page">
-                <a class="page-link" href="#" onclick="changePage(event, 'prev')">&lt;</a>
-            </li>
-        `;
-    }
+        if (currentPage > 1) {
+            pagination.innerHTML += `
+                <li class="page-item" id="prev-page">
+                    <a class="page-link" href="#" onclick="changePage(event, 'prev')">&lt;</a>
+                </li>
+            `;
+        }
 
-    for (let i = 1; i <= totalPages; i++) {
-        pagination.innerHTML += `
-            <li class="page-item ${i === currentPage ? 'active' : ''}">
-                <a class="page-link" href="#" onclick="changePage(event, ${i})">${i}</a>
-            </li>
-        `;
-    }
+        for (let i = 1; i <= totalPages; i++) {
+            pagination.innerHTML += `
+                <li class="page-item ${i === currentPage ? 'active' : ''}">
+                    <a class="page-link" href="#" onclick="changePage(event, ${i})">${i}</a>
+                </li>
+            `;
+        }
 
-    if (currentPage < totalPages) {
-        pagination.innerHTML += `
-            <li class="page-item" id="next-page">
-                <a class="page-link" href="#" onclick="changePage(event, 'next')">&gt;</a>
-            </li>
-        `;
-    }
+        if (currentPage < totalPages) {
+            pagination.innerHTML += `
+                <li class="page-item" id="next-page">
+                    <a class="page-link" href="#" onclick="changePage(event, 'next')">&gt;</a>
+                </li>
+            `;
+        }
+    });
 }
 
 function changePage(event, directionOrPage) {
