@@ -76,7 +76,15 @@
                             <div class="film-inleiding col-lg-4 col-sm-5 col-xs-6 border border-primary h-auto mt-2 me-5">
                                 <h2 class="titel-inleiding">Chronicles Of The Enchanted Forest</h2>
                                 <p>Embark on a magical journey through the Enchanted Forest in search of the elusive Moonstone.</p>
-                                <button class="btn btn-primary btn-sm">Details</button>
+                                <button class="btn btn-primary btn-sm"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#filmDetailsModal"
+                                        data-title="Chronicles of the Enchanted Forest: The Quest for the Moonstone"
+                                        data-director="Penelope Sinclair-Jones"
+                                        data-genre="Fantasy/Adventure"
+                                        data-length="134"
+                                        data-description="Unraveling ancient prophecies, Aurora embarks on a celestial journey to fulfill her destiny, confronting dark forces and unlocking the secrets of the cosmos."
+                                        data-image="https://fullstackgroup1.netlify.app/assets/student3/Chronicles_main.png">Details</button>
                             </div>
                         </div>
                         <div class="carousel-item">
@@ -87,7 +95,15 @@
                             <div class="film-inleiding col-lg-4 col-sm-5 col-xs-6 border border-primary h-auto mt-2 me-5">
                                 <h2 class="titel-inleiding">Aurora's Awakening</h2>
                                 <p class="sm-screen">Witness the awakening of Aurora as she fulfills prophecies amidst celestial wonders and cosmic powers.</p>
-                                <button class="btn btn-primary btn-sm">Details</button>
+                                <button class="btn btn-primary btn-sm"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#filmDetailsModal"
+                                        data-title="Aurora's Awakening: Prophecies of the Starborn"
+                                        data-director="Alexander Von Hammersmith"
+                                        data-genre="Fantasy/Adventure"
+                                        data-length="157"
+                                        data-description="Amidst mystical realms, a courageous band embarks on a perilous quest to retrieve the legendary Moonstone, battling dark sorcery and forging unbreakable bonds."
+                                        data-image="https://fullstackgroup1.netlify.app/assets/student3/AurorasAwakening_main.png">Details</button>
                             </div>
                         </div>
                         <div class="carousel-item">
@@ -98,7 +114,15 @@
                             <div class="film-inleiding col-lg-4 col-sm-5 col-xs-6 border-primary h-auto mt-2 me-5">
                                 <h2 class="titel-inleiding">Sirens Of The Deep</h2>
                                 <p class="sm-screen">Dive deep into the mysteries of Atlantis as a daring expedition uncovers ancient secrets.</p>
-                                <button class="btn btn-primary btn-sm">Details</button>
+                                <button class="btn btn-primary btn-sm"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#filmDetailsModal"
+                                        data-title="Sirens of the Deep: The Atlantis Expedition"
+                                        data-director="Maximilian Frost"
+                                        data-genre="Sci-Fi/Fantasy/Adventure"
+                                        data-length="115"
+                                        data-description="Dive into the depths of myth and legend as explorers venture to rediscover the lost city of Atlantis, encountering ancient wonders and perilous secrets."
+                                        data-image="https://fullstackgroup1.netlify.app/assets/student3/SirensOfTheDeep_main.png">Details</button>
                             </div>
                         </div>
                         <div class="carousel-item">
@@ -109,7 +133,15 @@
                             <div class="film-inleiding col-lg-4 col-sm-4 col-xs-6 border border-primary h-auto mt-2 me-5">
                                 <h2 class="titel-inleiding">Phantom Shadows</h2>
                                 <p class="sm-screen">Explore the haunting echoes from the underworld as shadows reveal long-forgotten secrets and hidden truths.</p>
-                                <button class="btn btn-primary btn-sm">Details</button>
+                                <button class="btn btn-primary btn-sm"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#filmDetailsModal"
+                                        data-title="Phantom Shadows: Echoes from the Underworld"
+                                        data-director="Isabella Montague"
+                                        data-genre="Supernatural/Thriller"
+                                        data-length="102"
+                                        data-description="In the shadows of the underworld, echoes of the past haunt the present, unveiling a tale of deception, revenge, and the pursuit of redemption."
+                                        data-image="https://fullstackgroup1.netlify.app/assets/student3/PhantomShadows_main.png">Details</button>
                             </div>
                         </div>
                     </div>
@@ -123,10 +155,10 @@
                     </button>
                 </div>
             </section>
-            <section class="bg-dark w-100 text-white border-top border-bottom border-white">
+            <section class="bg-dark w-100 text-white border-top border-bottom border-white" id="searchbar">
                 <div class="row">
                     <div class="input-group mb-3 mx-auto pt-4 pb-2" style="width: 33.3%">
-                        <input type="text" class="form-control rounded-0" placeholder="Choose a movie" aria-label="Choose a movie"
+                        <input type="text" class="form-control rounded-0" placeholder="Zoek een film" aria-label="Choose a movie"
                                aria-describedby="button-addon2">
                         <button class="btn btn-primary btn-outline-white text-white d-none d-md-block" type="button" id="button-addon2">
                             Zoek
@@ -135,186 +167,42 @@
                 </div>
             </section>
             <section class="w-100 film text-white">
-                <div class="film-container" style="padding-left: 10%">
-                    <div class="row py-5 w-100 mx-auto">
+                <div class="container" style="padding-left: 10%">
+                    <div class="row py-3 w-100 mx-auto">
                         <h2 class="pb-3">NIEUWE FILMS</h2>
-                        <div class="position-relative film1 mb-4" style="width: 16rem;">
-                            <img src="assets/student3/Chronicles_main.png" class="card-img-top border border-white" alt="...">
-                            <img src="assets/student3/al.png" class="kijkwijzer-rating position-absolute top-0 end-0" alt="">
-                            <button
-                                class="btn btn-primary btn-lg card-btn position-absolute bottom-0 start-50 translate-middle-x border border-white"
-                                style="margin-bottom: 150px">Details
-                            </button>
-                            <div class="card-body pt-2">
-                                <h4 class="card-title">Chronicles of the Enchanted Forest: The Quest for the Moonstone</h4>
-                            </div>
-                        </div>
-                        <div class="position-relative film1 mb-4 d-none d-md-block" style="width: 16rem;">
-                            <img src="assets/student3/SirensOfTheDeep_main.png" class="card-img-top border border-white" alt="...">
-                            <img src="assets/student3/al.png" class="kijkwijzer-rating position-absolute top-0 end-0" alt="">
-                            <button
-                                class="btn btn-primary btn-lg card-btn position-absolute bottom-0 start-50 translate-middle-x border border-white"
-                                style="margin-bottom: 150px">Details
-                            </button>
-                            <div class="card-body pt-2">
-                                <h4 class="card-title">Sirens of the Deep: The Atlantis Expedition</h4>
-                            </div>
-                        </div>
-                        <div class="position-relative film1 mb-4 d-none d-lg-block" style="width: 16rem;">
-                            <img src="assets/student3/AurorasAwakening_main.png" class="card-img-top border border-white" alt="...">
-                            <img src="assets/student3/al.png" class="kijkwijzer-rating position-absolute top-0 end-0" alt="">
-                            <button
-                                class="btn btn-primary btn-lg card-btn position-absolute bottom-0 start-50 translate-middle-x border border-white"
-                                style="margin-bottom: 150px">Details
-                            </button>
-                            <div class="card-body pt-2">
-                                <h4 class="card-title">Aurora's Awakening: Prophecies of the Starborn</h4>
-                            </div>
-                        </div>
-                        <div class="position-relative film1 mb-4 d-none d-xl-block" style="width: 16rem;">
-                            <img src="assets/student3/PhantomShadows_main.png" class="card-img-top border border-white" alt="...">
-                            <img src="assets/student3/al.png" class="kijkwijzer-rating position-absolute top-0 end-0" alt="">
-                            <button
-                                class="btn btn-primary btn-lg card-btn position-absolute bottom-0 start-50 translate-middle-x border border-white"
-                                style="margin-bottom: 150px">Details
-                            </button>
-                            <div class="card-body pt-2">
-                                <h4 class="card-title">Phantom Shadows: Echoes from the Underworld</h4>
-                            </div>
-                        </div>
-                        <div class="position-relative film1 mb-4 d-none .d-xl-block" style="width: 16rem;">
-                            <img src="assets/student3/haunting_main.png" class="card-img-top border border-white" alt="...">
-                            <img src="assets/student3/al.png" class="kijkwijzer-rating position-absolute top-0 end-0" alt="">
-                            <button
-                                class="btn btn-primary btn-lg card-btn position-absolute bottom-0 start-50 translate-middle-x border border-white"
-                                style="margin-bottom: 150px">Details
-                            </button>
-                            <div class="card-body pt-2">
-                                <h4 class="card-title">The Haunting Shadows: Echoes of Fear</h4>
+                        <div id="filmNieuw" class="row">
+                            <div id="loadingNieuwe" class="text-center my-5">
+                                <div class="spinner-border" role="status">
+                                    <span class="visually-hidden">Loading...</span>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
             <section class="w-100 film text-white">
-                <div class="film-container" style="padding-left: 10%">
-                    <div class="row py-5 col-xs-8 offset-xs-2">
+                <div class="container" style="padding-left: 10%">
+                    <div class="row py-5 col-xs-8 offset-xs-2 mx-auto">
                         <h2 class="pb-3">LAATSTE KANS</h2>
-                        <div class="position-relative film1 mb-4" style="width: 16rem;">
-                            <img src="assets/student3/Sakura_main.png" class="card-img-top border border-white" alt="...">
-                            <img src="assets/student3/al.png" class="kijkwijzer-rating position-absolute top-0 end-0" alt="">
-                            <button
-                                class="btn btn-primary btn-lg card-btn position-absolute bottom-0 start-50 translate-middle-x border border-white"
-                                style="margin-bottom: 150px">Details
-                            </button>
-                            <div class="card-body pt-2">
-                                <h4 class="card-title">Sakura's Journey: The Whispering Winds of Destiny</h4>
-                            </div>
-                        </div>
-                        <div class="position-relative film1 mb-4 d-none d-md-block" style="width: 16rem;">
-                            <img src="assets/student3/NeonNexus_main.png" class="card-img-top border border-white" alt="...">
-                            <img src="assets/student3/al.png" class="kijkwijzer-rating position-absolute top-0 end-0" alt="">
-                            <button
-                                class="btn btn-primary btn-lg card-btn position-absolute bottom-0 start-50 translate-middle-x border border-white"
-                                style="margin-bottom: 150px">Details
-                            </button>
-                            <div class="card-body pt-2">
-                                <h4 class="card-title">Neon Nexus: Chronicles of the Cybernetic Underground</h4>
-                            </div>
-                        </div>
-                        <div class="position-relative film1 mb-4 d-none d-lg-block" style="width: 16rem;">
-                            <img src="assets/student3/StarlitSerenade_main.png" class="card-img-top border border-white" alt="...">
-                            <img src="assets/student3/al.png" class="kijkwijzer-rating position-absolute top-0 end-0" alt="">
-                            <button
-                                class="btn btn-primary btn-lg card-btn position-absolute bottom-0 start-50 translate-middle-x border border-white"
-                                style="margin-bottom: 150px">Details
-                            </button>
-                            <div class="card-body pt-2">
-                                <h4 class="card-title">Starlit Serenade: Love in the Moonlight</h4>
-                            </div>
-                        </div>
-                        <div class="position-relative film1 mb-4 d-none d-xl-block" style="width: 16rem;">
-                            <img src="assets/student3/SecretScrolls_main.png" class="card-img-top border border-white" alt="...">
-                            <img src="assets/student3/al.png" class="kijkwijzer-rating position-absolute top-0 end-0" alt="">
-                            <button
-                                class="btn btn-primary btn-lg card-btn position-absolute bottom-0 start-50 translate-middle-x border border-white"
-                                style="margin-bottom: 150px">Details
-                            </button>
-                            <div class="card-body pt-2">
-                                <h4 class="card-title">The Secret Scrolls: Quest for the Lost Civilization</h4>
-                            </div>
-                        </div>
-                        <div class="position-relative film1 mb-4 d-none .d-xl-block" style="width: 16rem;">
-                            <img src="assets/student3/Stellar_main.png" class="card-img-top border border-white" alt="...">
-                            <img src="assets/student3/al.png" class="kijkwijzer-rating position-absolute top-0 end-0" alt="">
-                            <button
-                                class="btn btn-primary btn-lg card-btn position-absolute bottom-0 start-50 translate-middle-x border border-white"
-                                style="margin-bottom: 150px">Details
-                            </button>
-                            <div class="card-body pt-2">
-                                <h4 class="card-title">Stellar Eclipse: A Tale of Interstellar War</h4>
+                        <div id="filmLaatsteKans" class="row">
+                            <div id="loadingLaatste" class="text-center my-5">
+                                <div class="spinner-border" role="status">
+                                    <span class="visually-hidden">Loading...</span>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
             <section class="w-100 film text-white">
-                <div class="film-container" style="padding-left: 10%">
-                    <div class="row py-5 col-xs-8 offset-xs-2">
-                        <h2 class="pb-3">AVANT-PREMIÉRE</h2>
-                        <div class="position-relative film1 mb-4" style="width: 16rem;">
-                            <img src="assets/student3/BlackwoodManor_main.png" class="card-img-top border border-white" alt="...">
-                            <img src="assets/student3/al.png" class="kijkwijzer-rating position-absolute top-0 end-0" alt="">
-                            <button
-                                class="btn btn-primary btn-lg card-btn position-absolute bottom-0 start-50 translate-middle-x border border-white"
-                                style="margin-bottom: 150px">Details
-                            </button>
-                            <div class="card-body pt-2">
-                                <h4 class="card-title">Haunting of Blackwood Manor</h4>
-                            </div>
-                        </div>
-                        <div class="position-relative film1 mb-4 d-none d-md-block" style="width: 16rem;">
-                            <img src="assets/student3/SilverSerpent_main.png" class="card-img-top border border-white" alt="...">
-                            <img src="assets/student3/al.png" class="kijkwijzer-rating position-absolute top-0 end-0" alt="">
-                            <button
-                                class="btn btn-primary btn-lg card-btn position-absolute bottom-0 start-50 translate-middle-x border border-white"
-                                style="margin-bottom: 150px">Details
-                            </button>
-                            <div class="card-body pt-2">
-                                <h4 class="card-title">Silver Serpent: Champion of the Underworld</h4>
-                            </div>
-                        </div>
-                        <div class="position-relative film1 mb-4 d-none d-lg-block" style="width: 16rem;">
-                            <img src="assets/student3/DragonsFury_main.png" class="card-img-top border border-white" alt="...">
-                            <img src="assets/student3/al.png" class="kijkwijzer-rating position-absolute top-0 end-0" alt="">
-                            <button
-                                class="btn btn-primary btn-lg card-btn position-absolute bottom-0 start-50 translate-middle-x border border-white"
-                                style="margin-bottom: 150px">Details
-                            </button>
-                            <div class="card-body pt-2">
-                                <h4 class="card-title">Dragon's Fury: Rise of the Wyvern</h4>
-                            </div>
-                        </div>
-                        <div class="position-relative film1 mb-4 d-none d-xl-block" style="width: 16rem;">
-                            <img src="assets/student3/CelestialCity_main.png" class="card-img-top border border-white" alt="...">
-                            <img src="assets/student3/al.png" class="kijkwijzer-rating position-absolute top-0 end-0" alt="">
-                            <button
-                                class="btn btn-primary btn-lg card-btn position-absolute bottom-0 start-50 translate-middle-x border border-white"
-                                style="margin-bottom: 150px">Details
-                            </button>
-                            <div class="card-body pt-2">
-                                <h4 class="card-title">The Celestial City: Gates of Eternity</h4>
-                            </div>
-                        </div>
-                        <div class="position-relative film1 mb-4 d-none .d-xl-block" style="width: 16rem;">
-                            <img src="assets/student3/PawsClaws_main.png" class="card-img-top border border-white" alt="...">
-                            <img src="assets/student3/al.png" class="kijkwijzer-rating position-absolute top-0 end-0" alt="">
-                            <button
-                                class="btn btn-primary btn-lg card-btn position-absolute bottom-0 start-50 translate-middle-x border border-white"
-                                style="margin-bottom: 150px">Details
-                            </button>
-                            <div class="card-body pt-2">
-                                <h4 class="card-title">Paws and Claws: The Great Animal Rescue</h4>
+                <div class="container" style="padding-left: 10%">
+                    <div class="row py-5 col-xs-8 offset-xs-2 mx-auto">
+                        <h2 class="pb-3">AVANT-PREMIÈRE</h2>
+                        <div id="filmAvantPrem" class="row">
+                            <div id="loadingAvant" class="text-center my-5">
+                                <div class="spinner-border" role="status">
+                                    <span class="visually-hidden">Loading...</span>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -333,7 +221,36 @@
                 <p class="text-center "><a href="https://thomasmore.be">&copy; Thomas More </a>- Deze site is een bedacht idee van een cinema - Deze pagina is gemaakt door Robbe Claes</p>
             </footer>
         </main>
-
+        <div class="modal fade" id="filmDetailsModal" tabindex="-1" aria-labelledby="filmDetailsModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content grey-background">
+                    <div class="modal-header border border-bottom-0 border-dark">
+                        <h5 class="modal-title" id="filmDetailsModalLabel">Tickets</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body border border-dark">
+                        <div class="container-fluid">
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <img src="" id="modalFilmImage" class="img-fluid border border-black" alt="Movie Image">
+                                </div>
+                                <div class="col-md-8">
+                                    <h2 id="modalFilmTitle"></h2>
+                                    <p><strong>Regisseur:</strong> <span id="modalFilmDirector"></span></p>
+                                    <p><strong>Genre:</strong> <span id="modalFilmGenre"></span></p>
+                                    <p><strong>Lengte:</strong> <span id="modalFilmLength"></span> min</p>
+                                    <p><strong>Beschrijving:</strong> <br> <span id="modalFilmDescription"></span></p>
+                                    <button type="button" class="btn btn-primary" id="getTicketsButton">Get Tickets</button>
+                                    <a href="https://www.youtube.com/watch?v=coD8Yem9K7Iautoplay=1" target="_blank" class="btn btn-primary border-white">Bekijk trailer</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
         <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/student3page1.js"></script>
     </body>
+
 </html>

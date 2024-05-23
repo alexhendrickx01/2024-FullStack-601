@@ -76,7 +76,15 @@
                             <div class="film-inleiding col-lg-4 col-sm-5 col-xs-6 border border-primary h-auto mt-2 me-5">
                                 <h2 class="titel-inleiding">Chronicles Of The Enchanted Forest</h2>
                                 <p>Embark on a magical journey through the Enchanted Forest in search of the elusive Moonstone.</p>
-                                <button class="btn btn-primary btn-sm">Details</button>
+                                <button class="btn btn-primary btn-sm"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#filmDetailsModal"
+                                        data-title="Chronicles of the Enchanted Forest: The Quest for the Moonstone"
+                                        data-director="Penelope Sinclair-Jones"
+                                        data-genre="Fantasy/Adventure"
+                                        data-length="134"
+                                        data-description="Unraveling ancient prophecies, Aurora embarks on a celestial journey to fulfill her destiny, confronting dark forces and unlocking the secrets of the cosmos."
+                                        data-image="https://fullstackgroup1.netlify.app/assets/student3/Chronicles_main.png">Details</button>
                             </div>
                         </div>
                         <div class="carousel-item">
@@ -87,7 +95,15 @@
                             <div class="film-inleiding col-lg-4 col-sm-5 col-xs-6 border border-primary h-auto mt-2 me-5">
                                 <h2 class="titel-inleiding">Aurora's Awakening</h2>
                                 <p class="sm-screen">Witness the awakening of Aurora as she fulfills prophecies amidst celestial wonders and cosmic powers.</p>
-                                <button class="btn btn-primary btn-sm">Details</button>
+                                <button class="btn btn-primary btn-sm"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#filmDetailsModal"
+                                        data-title="Aurora's Awakening: Prophecies of the Starborn"
+                                        data-director="Alexander Von Hammersmith"
+                                        data-genre="Fantasy/Adventure"
+                                        data-length="157"
+                                        data-description="Amidst mystical realms, a courageous band embarks on a perilous quest to retrieve the legendary Moonstone, battling dark sorcery and forging unbreakable bonds."
+                                        data-image="https://fullstackgroup1.netlify.app/assets/student3/AurorasAwakening_main.png">Details</button>
                             </div>
                         </div>
                         <div class="carousel-item">
@@ -98,7 +114,15 @@
                             <div class="film-inleiding col-lg-4 col-sm-5 col-xs-6 border-primary h-auto mt-2 me-5">
                                 <h2 class="titel-inleiding">Sirens Of The Deep</h2>
                                 <p class="sm-screen">Dive deep into the mysteries of Atlantis as a daring expedition uncovers ancient secrets.</p>
-                                <button class="btn btn-primary btn-sm">Details</button>
+                                <button class="btn btn-primary btn-sm"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#filmDetailsModal"
+                                        data-title="Sirens of the Deep: The Atlantis Expedition"
+                                        data-director="Maximilian Frost"
+                                        data-genre="Sci-Fi/Fantasy/Adventure"
+                                        data-length="115"
+                                        data-description="Dive into the depths of myth and legend as explorers venture to rediscover the lost city of Atlantis, encountering ancient wonders and perilous secrets."
+                                        data-image="https://fullstackgroup1.netlify.app/assets/student3/SirensOfTheDeep_main.png">Details</button>
                             </div>
                         </div>
                         <div class="carousel-item">
@@ -109,7 +133,15 @@
                             <div class="film-inleiding col-lg-4 col-sm-4 col-xs-6 border border-primary h-auto mt-2 me-5">
                                 <h2 class="titel-inleiding">Phantom Shadows</h2>
                                 <p class="sm-screen">Explore the haunting echoes from the underworld as shadows reveal long-forgotten secrets and hidden truths.</p>
-                                <button class="btn btn-primary btn-sm">Details</button>
+                                <button class="btn btn-primary btn-sm"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#filmDetailsModal"
+                                        data-title="Phantom Shadows: Echoes from the Underworld"
+                                        data-director="Isabella Montague"
+                                        data-genre="Supernatural/Thriller"
+                                        data-length="102"
+                                        data-description="In the shadows of the underworld, echoes of the past haunt the present, unveiling a tale of deception, revenge, and the pursuit of redemption."
+                                        data-image="https://fullstackgroup1.netlify.app/assets/student3/PhantomShadows_main.png">Details</button>
                             </div>
                         </div>
                     </div>
@@ -130,111 +162,13 @@
                     </div>
                 </div>
             </section>
-            <section class="film text-white my-5">
-                <div class="container">
-                    <div class="mx-5 row flex-md-row justify-content-md-between">
-                        <div class="col-md-4">
-                            <img src="assets/student3/Echoes_main.png" alt="comingsoon" style="width: 100%; height: auto;"
-                                 class="border border-white">
-                        </div>
-                        <div class="col-md-8 border-start border-white row flex-column justify-content-center mt-3">
-                            <div>
-                                <h3 class="text-info">Echoes of Eternity</h3>
-                                <p><span class="text-info">Release datum</span> 3 april 2024</p>
-                                <p><span class="text-info">Van</span> Robbe Claes</p>
-                                <p><span class="text-info">Beschrijving</span><br> A detective delves into a series of
-                                    mysterious disappearances in a small town, uncovering dark secrets and uncovering a
-                                    sinister plot that transcends time itself.</p>
-                                <button type="button" class="btn btn-primary border-white">Bekijk trailer</button>
-                            </div>
-                        </div>
+            <div id="comingSoon">
+                <div id="loadingAvant" class="text-center my-5">
+                    <div class="spinner-border" role="status">
+                        <span class="visually-hidden">Loading...</span>
                     </div>
                 </div>
-            </section>
-            <section class="film text-white my-5">
-                <div class="container">
-                    <div class="mx-5 row flex-md-row justify-content-md-between">
-                        <div class="col-md-4">
-                            <img src="assets/student3/guardians_main.png" alt="comingsoon" style="width: 100%; height: auto;"
-                                 class="border border-white">
-                        </div>
-                        <div class="col-md-8 border-start border-white row flex-column justify-content-center mt-3">
-                            <div>
-                                <h3 class="text-info">Chronicles of the Celestial Guardians</h3>
-                                <p><span class="text-info">Release datum</span> 17 april 2024</p>
-                                <p><span class="text-info">Van</span> Alex Hendrickx</p>
-                                <p><span class="text-info">Beschrijving</span><br>Chronicles of the Celestial Guardians
-                                    follows a diverse group of heroes as they unite against darkness, wielding ancient
-                                    powers to protect their realm from imminent peril and preserve cosmic balance.</p>
-                                <button type="button" class="btn btn-primary border-white">Bekijk trailer</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <section class="film text-white my-5">
-                <div class="container">
-                    <div class="mx-5 row flex-md-row justify-content-md-between">
-                        <div class="col-md-4">
-                            <img src="assets/student3/masquarade_main.png" alt="comingsoon" style="width: 100%; height: auto;"
-                                 class="border border-white">
-                        </div>
-                        <div class="col-md-8 border-start border-white row flex-column justify-content-center mt-3">
-                            <div>
-                                <h3 class="text-info">Midnight Masquarade</h3>
-                                <p><span class="text-info">Release datum</span> 5 mei 2024</p>
-                                <p><span class="text-info">Van</span> Maxim Balaban</p>
-                                <p><span class="text-info">Beschrijving</span><br>Midnight Masquerade whisks viewers into a world of
-                                    intrigue and romance as secrets unravel at a lavish masquerade ball, where love and deception dance
-                                    under the cloak of night.</p>
-                                <button type="button" class="btn btn-primary border-white">Bekijk trailer</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <section class="film text-white my-5">
-                <div class="container">
-                    <div class="mx-5 row flex-md-row justify-content-md-between">
-                        <div class="col-md-4">
-                            <img src="assets/student3/neon_main.png" alt="comingsoon" style="width: 100%; height: auto;"
-                                 class="border border-white">
-                        </div>
-                        <div class="col-md-8 border-start border-white row flex-column justify-content-center mt-3">
-                            <div>
-                                <h3 class="text-info">Neon Night</h3>
-                                <p><span class="text-info">Release datum</span> 6 mei 2024</p>
-                                <p><span class="text-info">Van</span> Thibeau Aerts</p>
-                                <p><span class="text-info">Beschrijving</span><br>Neon Night revs up the excitement
-                                    with high-speed thrills and pulse-pounding action as rival racers clash under the
-                                    neon glow of urban circuits in a quest for victory and redemption.</p>
-                                <button type="button" class="btn btn-primary border-white">Bekijk trailer</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <section class="film text-white my-5">
-                <div class="container">
-                    <div class="mx-5 row flex-md-row justify-content-md-between">
-                        <div class="col-md-4">
-                            <img src="assets/student3/Whispers_main.png" alt="comingsoon" style="width: 100%; height: auto;"
-                                 class="border border-white">
-                        </div>
-                        <div class="col-md-8 border-start border-white row flex-column justify-content-center mt-3">
-                            <div>
-                                <h3 class="text-info">Whispers of the Wind</h3>
-                                <p><span class="text-info">Release datum</span> 15 juni 2024</p>
-                                <p><span class="text-info">Van</span> Stef Pauwels</p>
-                                <p><span class="text-info">Beschrijving</span><br>Whispers in the Wind paints a tale of love's
-                                    delicate dance, where fleeting moments and gentle whispers ignite a passionate romance amidst
-                                    the whispers of the wind.</p>
-                                <button type="button" class="btn btn-primary border-white">Bekijk trailer</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
+            </div>
             <footer class="footerindex pb-3 pt-5 my-3 z-10 position-absolute start-50 translate-middle-x">
                 <ul class="nav justify-content-center border-bottom pb-3 mb-3">
                     <li class="nav-item"><a href="student3page1.html" class="nav-link px-2 ">Programma</a></li>
@@ -248,8 +182,36 @@
                 <p class="text-center "><a href="https://thomasmore.be">&copy; Thomas More </a>- Deze site is een bedacht idee van een cinema - Deze pagina is gemaakt door Robbe Claes</p>
             </footer>
         </main>
-
+        <div class="modal fade" id="filmDetailsModal" tabindex="-1" aria-labelledby="filmDetailsModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content grey-background">
+                    <div class="modal-header border border-bottom-0 border-dark">
+                        <h5 class="modal-title" id="filmDetailsModalLabel">Tickets</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body border border-dark">
+                        <div class="container-fluid">
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <img src="" id="modalFilmImage" class="img-fluid border border-black" alt="Movie Image">
+                                </div>
+                                <div class="col-md-8">
+                                    <h2 id="modalFilmTitle"></h2>
+                                    <p><strong>Regisseur:</strong> <span id="modalFilmDirector"></span></p>
+                                    <p><strong>Genre:</strong> <span id="modalFilmGenre"></span></p>
+                                    <p><strong>Lengte:</strong> <span id="modalFilmLength"></span> min</p>
+                                    <p><strong>Beschrijving:</strong> <br> <span id="modalFilmDescription"></span></p>
+                                    <button type="button" class="btn btn-primary" id="getTicketsButton">Get Tickets</button>
+                                    <a href="https://www.youtube.com/watch?v=coD8Yem9K7Iautoplay=1" target="_blank" class="btn btn-primary border-white">Bekijk trailer</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
         <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/student3page2.js"></script>
     </body>
 </html>
 
