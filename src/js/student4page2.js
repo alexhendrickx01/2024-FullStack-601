@@ -1,5 +1,3 @@
-// Author:
-// Example starter JavaScript for disabling form submissions if there are invalid fields
 (() => {
     'use strict'
 
@@ -18,32 +16,6 @@
         }, false)
     })
 })()
-
-
-
-// Post emails
-
-
-// const url = 'https://full-stack-api-601.vercel.app/postEmail';
-// const url = 'https://www.httpbin.org/status/403';
-// const url = 'https://www.httpbin.org/status/200';
-//
-// fetch(url)
-//     .then((response) => {
-//         if (!response.ok) {
-//             if (response.status === 403) throw Error(`You don't have access to this file`);
-//             if (response.status === 404) throw Error('The requested file was not found');
-//             // add some other status codes ...
-//             throw Error('Something went wrong with your request');
-//         }
-//         return response.text();  //we only get here if there is no error
-//     })
-//     .then((res) => {
-//         console.log(res);
-//     })
-//     .catch((error) => console.error(error.message));
-
-
 
 let submitButton = document.getElementById("send");
 let isSending = false;
@@ -68,9 +40,11 @@ submitButton.addEventListener("click", function sendEmail(event) {
 
     postEmail(email)
         .then(() => {
-
             emailInput.value = "";
             isSending = false;
+
+            // Haal de laatste ingediende e-mail op
+            getEmail();
         })
         .catch((error) => {
             console.error('Er is een fout opgetreden bij het verzenden van de e-mail:', error);
@@ -101,6 +75,44 @@ const postEmail = (email) => {
             return response.json();
         });
 };
+
+// URL voor het ophalen van de laatste e-mail
+const url1 = "https://full-stack-api-601.vercel.app/getEmail";
+
+function getEmail() {
+    fetch(url1)
+        .then((response) => {
+            if (!response.ok) {
+                throw new Error('Network response was not ok');
+            }
+            return response.json();
+        })
+        .then((data) => {
+            const latestEmail = data.emails[data.emails.length - 1];
+            let card = "";
+            if (latestEmail) {
+                card = `
+                        <h2>Je hebt succesvol gesubscribed aan onze blog!</h2>
+                        <p>${latestEmail.Email}</p>
+                        `;
+            } else {
+                card = "<p>Geen e-mails gevonden</p>";
+            }
+            document.getElementById("users").innerHTML = card;
+
+            // Toon de modal na het bijwerken van de inhoud
+            const successModal = new bootstrap.Modal(document.getElementById('successModal'));
+            successModal.show();
+        })
+        .catch((error) => console.error('Er is een fout opgetreden bij het ophalen van de e-mail:', error));
+}
+
+
+
+
+
+
+
 
 
 
