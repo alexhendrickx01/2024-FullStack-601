@@ -1,4 +1,4 @@
-// Author:
+// Author: Alex Hendrickx
 
 const myCarouselElement = document.querySelector('#carouselSlideDeck')
 

@@ -1,3 +1,5 @@
+// Author: Alex Hendrickx
+
 (() => {
     'use strict'
 
